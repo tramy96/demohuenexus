@@ -12,7 +12,7 @@ Không. AI chỉ "phiên dịch" câu tiếng Việt thành các mã tiêu chí.
 AI không được tạo địa điểm, chỉ chọn mã trong danh sách 52 từ khóa. Mọi mã AI trả về phải qua bộ lọc từ khóa chuẩn: không có trong bộ là bị bỏ. Thông tin địa điểm đến từ hồ sơ có nguồn, không từ AI.
 
 **4. Nếu mất mạng hoặc Gemini lỗi thì sao?**
-Web tự chuyển sang từ điển đồng nghĩa và hiện dòng nhỏ báo lý do. Em đã thử 5 tình huống: không có khóa, khóa sai, mất mạng, Gemini lỗi 500, Gemini trả kết quả hỏng hoặc quá 8 giây. Cả 5 đều không làm demo đứng. *(Em thử bằng Gemini giả; lúc demo nên thử cả bằng khóa thật.)*
+Web tự chuyển sang từ điển đồng nghĩa và hiện dòng nhỏ báo lý do. Em đã thử 5 tình huống: không có khóa, khóa sai, mất mạng, Gemini lỗi 500, Gemini trả kết quả hỏng hoặc quá thời gian chờ (tối đa khoảng 14 giây). Cả 5 đều không làm demo đứng. *(Em thử bằng Gemini giả; lúc demo nên thử cả bằng khóa thật.)*
 
 **5. Làm sao bảo vệ khóa API?**
 Khóa chỉ nằm trong máy chủ (`.env.local` khi chạy máy, Environment Variables trên Vercel), tên biến không có `NEXT_PUBLIC_` nên không bao giờ gửi xuống trình duyệt. `.gitignore` chặn `.env.local` để không lên GitHub. Em gọi Gemini từ API route phía máy chủ, gửi khóa bằng header. Có giới hạn 30 lượt/phút mỗi IP. Nếu lộ thì thu hồi và tạo khóa mới.

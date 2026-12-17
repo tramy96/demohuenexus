@@ -2,7 +2,7 @@
 // Chạy ở MÁY CHỦ nên khóa GEMINI_API_KEY không bao giờ gửi xuống trình duyệt.
 //
 // Thứ tự xử lý:
-//   1. Có khóa -> hỏi Gemini (tối đa 8 giây) -> lọc bằng bộ từ khóa chuẩn
+//   1. Có khóa -> hỏi Gemini (tối đa khoảng 14 giây, thử cả model dự phòng) -> lọc bằng bộ từ khóa chuẩn
 //   2. Không có khóa / Gemini lỗi / quá chậm / trả kết quả hỏng -> dùng từ điển đồng nghĩa
 // Dù thế nào cũng trả về kết quả dùng được. Demo không bao giờ đứng.
 import { criteria } from "@/lib/data";
@@ -10,7 +10,7 @@ import { buildIndex } from "@/lib/keywords.mjs";
 import { parseOffline, callGeminiChain } from "@/lib/parser.mjs";
 import { GEMINI_MODEL, GEMINI_FALLBACK_MODELS, MAX_QUERY_LENGTH } from "@/lib/config";
 
-export const maxDuration = 20; // giây: đủ cho 8 giây chờ Gemini + thời gian dự phòng
+export const maxDuration = 30; // giây: đủ cho tối đa 14 giây chờ Gemini + thời gian dự phòng
 
 const index = buildIndex(criteria);
 

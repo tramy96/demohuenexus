@@ -21,7 +21,7 @@ Chạy trên dữ liệu thật `data/locations.json` (6 địa điểm, tất c
 | Kiểm thử | Kết quả |
 |---|---|
 | `npm test`: từ điển, gợi ý không dấu, bộ lọc AI, Gemini bằng hàm giả, nạp dữ liệu, từng ngưỡng chấm điểm | **80/80 đạt** |
-| API route với máy chủ Gemini giả: trả đúng, bọc ```json, có mã lạ, trả chữ, lỗi 500, chậm 15 giây | Đúng cả 6: mã lạ bị lọc; các lỗi tự chuyển sang từ điển (chậm → chờ đúng 8 giây rồi chuyển) |
+| API route với máy chủ Gemini giả: trả đúng, bọc ```json, có mã lạ, trả chữ, lỗi 500, chậm 15 giây | Đúng cả 6: mã lạ bị lọc; các lỗi tự chuyển sang từ điển (chậm → chờ tối đa khoảng 14 giây rồi chuyển) |
 | API route khi không có khóa / khóa sai (403) / cổng đóng / mạng ngoài bị chặn | Cả 4 đều trả kết quả từ điển kèm lý do |
 | Giao diện bằng Chrome thật (khổ điện thoại 390 px): chọn mẫu, bấm × và khôi phục, mở hồ sơ, bản đồ, gợi ý "chùa?", từ chối câu ngoài phạm vi, chặn mạng | **15/15 đạt**, không có lỗi JavaScript |
 | `npm run lint` | Không lỗi |

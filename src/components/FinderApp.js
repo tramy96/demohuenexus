@@ -30,7 +30,7 @@ export default function FinderApp({ criteria, places, dataMode }) {
     try {
       // Hỏi máy chủ (máy chủ sẽ gọi Gemini, hoặc tự dùng từ điển nếu Gemini không dùng được)
       const ctrl = new AbortController();
-      const timer = setTimeout(() => ctrl.abort(), 14000);
+      const timer = setTimeout(() => ctrl.abort(), 18000);
       const res = await fetch("/api/parse", {
         method: "POST",
         headers: { "Content-Type": "application/json" },

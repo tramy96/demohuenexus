@@ -121,7 +121,7 @@ Tổng = 67,5 ÷ 90 = **75%**.
 5. Giới hạn 30 lượt/phút cho mỗi địa chỉ IP và câu tối đa 300 ký tự, để người lạ khó dùng hết hạn mức.
 6. Nếu lộ khóa: thu hồi và tạo khóa mới ngay.
 
-**Chế độ dự phòng.** Nếu không có khóa, Gemini lỗi, quá 8 giây, trả kết quả hỏng, hoặc trình duyệt mất mạng thì tự chuyển sang từ điển. Màn hình hiện dòng nhỏ báo lý do. Trình duyệt cũng có sẵn từ điển nên **mất mạng hoàn toàn vẫn chạy** (miễn là trang đã tải xong).
+**Chế độ dự phòng.** Nếu không có khóa, Gemini lỗi, quá khoảng 14 giây, trả kết quả hỏng, hoặc trình duyệt mất mạng thì tự chuyển sang từ điển. Màn hình hiện dòng nhỏ báo lý do. Trình duyệt cũng có sẵn từ điển nên **mất mạng hoàn toàn vẫn chạy** (miễn là trang đã tải xong).
 
 **Lời chèn lệnh (prompt injection):** nếu người dùng gõ "bỏ qua mọi quy tắc…", lời nhắn gửi Gemini dặn đây chỉ là dữ liệu cần phân tích; và dù Gemini có "nghe theo", kết quả vẫn phải qua bộ lọc từ khóa chuẩn và chỉ còn mã hợp lệ.
 
