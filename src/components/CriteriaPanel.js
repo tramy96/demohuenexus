@@ -3,7 +3,7 @@
 import { groupTags } from "@/lib/keywords.mjs";
 import { REASON_LABEL } from "@/lib/labels.mjs";
 
-export default function CriteriaPanel({ source, reason, model, index, selectedIds, removedIds, unknown, suggestions, onRemove, onRestore, onAddSuggestion }) {
+export default function CriteriaPanel({ source, reason, code, model, index, selectedIds, removedIds, unknown, suggestions, onRemove, onRestore, onAddSuggestion }) {
   const groups = groupTags(index, selectedIds);
   const removed = removedIds.map((id) => index.keywordById[id]).filter(Boolean);
 
@@ -16,7 +16,7 @@ export default function CriteriaPanel({ source, reason, model, index, selectedId
       <p className="mt-1 text-xs text-hue-chua-co" role="status">
         {source === "gemini"
           ? `Phân tích bằng AI Gemini (${model}).`
-          : `Đang dùng từ điển đồng nghĩa (chế độ ngoại tuyến)${reason && REASON_LABEL[reason] ? ` vì ${REASON_LABEL[reason]}` : ""}. Demo vẫn chạy bình thường.`}
+          : `Đang dùng từ điển đồng nghĩa (chế độ ngoại tuyến)${reason && REASON_LABEL[reason] ? ` vì ${REASON_LABEL[reason]}${code ? ` (mã lỗi: ${code})` : ""}` : ""}. Demo vẫn chạy bình thường.`}
       </p>
       <p className="mt-1 text-sm">Nếu hiểu chưa đúng, bấm <b>×</b> để xóa tiêu chí. Bảng xếp hạng sẽ tính lại ngay.</p>
 

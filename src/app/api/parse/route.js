@@ -39,7 +39,7 @@ export async function POST(request) {
   const limited = tooMany(ip);
 
   const apiKey = process.env.GEMINI_API_KEY;
-  const offline = (reason) => Response.json({ source: "offline", reason, model: null, ...parseOffline(query, index) });
+  const offline = (reason, code = null) => Response.json({ source: "offline", reason, code, model: null, ...parseOffline(query, index) });
 
   if (!apiKey) return offline("no_key");
   if (limited) return offline("gemini_error");
@@ -47,8 +47,10 @@ export async function POST(request) {
   const baseUrl = process.env.GEMINI_API_BASE || undefined; // chỉ dùng khi kiểm thử với máy chủ giả
   const r = await callGemini({ query, index, apiKey, model: GEMINI_MODEL, baseUrl });
   if (!r.ok) {
+    // Ghi lỗi vào nhật ký của máy chủ (xem ở Vercel > Logs). Không ghi khóa.
+    console.error("[Gemini lỗi]", GEMINI_MODEL, r.reason, r.detail || "");
     const reason = r.reason === "timeout" ? "timeout" : r.reason === "bad_json" ? "bad_json" : r.reason === "network" ? "network" : "gemini_error";
-    return offline(reason);
+    return offline(reason, r.reason);
   }
   return Response.json({
     source: "gemini",

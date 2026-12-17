@@ -174,7 +174,11 @@ export async function callGemini({ query, index, apiKey, model, baseUrl = "https
       }),
       signal: ctrl.signal,
     });
-    if (!res.ok) return { ok: false, reason: `http_${res.status}` };
+    if (!res.ok) {
+      let detail = "";
+      try { detail = (await res.text()).slice(0, 300); } catch {}
+      return { ok: false, reason: `http_${res.status}`, detail };
+    }
     const data = await res.json();
     const text = (data?.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("");
     const obj = parseGeminiText(text);

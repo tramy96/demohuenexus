@@ -44,6 +44,7 @@ export default function FinderApp({ criteria, places, dataMode }) {
       result = {
         source: data.source === "gemini" ? "gemini" : "offline",
         reason: data.reason || null,
+        code: data.code || null,
         model: data.model || null,
         keywordIds: (data.keywordIds || []).filter((id) => index.keywordById[id]),
         unknown: data.unknown || [],
@@ -81,6 +82,7 @@ export default function FinderApp({ criteria, places, dataMode }) {
           <CriteriaPanel
             source={parsed.source}
             reason={parsed.reason}
+            code={parsed.code}
             model={parsed.model}
             index={index}
             selectedIds={selectedIds}
