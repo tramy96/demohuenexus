@@ -190,3 +190,20 @@ export async function callGemini({ query, index, apiKey, model, baseUrl = "https
     clearTimeout(timer);
   }
 }
+
+// Thử lần lượt nhiều model: nếu model đầu quá tải (503), hết lượt (429), không tồn tại (404),
+// lỗi máy chủ (5xx) hoặc quá chậm thì thử model kế tiếp. Lỗi do khóa (400/401/403) thì dừng ngay.
+const RETRYABLE = (r) => r === "timeout" || r === "bad_json" || r === "http_404" || r === "http_429" || /^http_5\d\d$/.test(r);
+export async function callGeminiChain({ models, totalMs = 9000, ...rest }) {
+  const start = Date.now();
+  let last = { ok: false, reason: "gemini_error" };
+  for (const model of models) {
+    const left = totalMs - (Date.now() - start);
+    if (left < 1500) break;
+    const r = await callGemini({ ...rest, model, timeoutMs: Math.min(5000, left) });
+    if (r.ok) return { ...r, model };
+    last = { ...r, model };
+    if (!RETRYABLE(r.reason)) break;
+  }
+  return last;
+}

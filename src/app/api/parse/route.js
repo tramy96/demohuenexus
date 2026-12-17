@@ -7,8 +7,8 @@
 // Dù thế nào cũng trả về kết quả dùng được. Demo không bao giờ đứng.
 import { criteria } from "@/lib/data";
 import { buildIndex } from "@/lib/keywords.mjs";
-import { parseOffline, callGemini } from "@/lib/parser.mjs";
-import { GEMINI_MODEL, MAX_QUERY_LENGTH } from "@/lib/config";
+import { parseOffline, callGeminiChain } from "@/lib/parser.mjs";
+import { GEMINI_MODEL, GEMINI_FALLBACK_MODELS, MAX_QUERY_LENGTH } from "@/lib/config";
 
 export const maxDuration = 20; // giây: đủ cho 8 giây chờ Gemini + thời gian dự phòng
 
@@ -45,17 +45,18 @@ export async function POST(request) {
   if (limited) return offline("gemini_error");
 
   const baseUrl = process.env.GEMINI_API_BASE || undefined; // chỉ dùng khi kiểm thử với máy chủ giả
-  const r = await callGemini({ query, index, apiKey, model: GEMINI_MODEL, baseUrl });
+  const models = [...new Set([GEMINI_MODEL, ...GEMINI_FALLBACK_MODELS])];
+  const r = await callGeminiChain({ query, index, apiKey, models, baseUrl });
   if (!r.ok) {
     // Ghi lỗi vào nhật ký của máy chủ (xem ở Vercel > Logs). Không ghi khóa.
-    console.error("[Gemini lỗi]", GEMINI_MODEL, r.reason, r.detail || "");
+    console.error("[Gemini lỗi]", r.model, r.reason, r.detail || "");
     const reason = r.reason === "timeout" ? "timeout" : r.reason === "bad_json" ? "bad_json" : r.reason === "network" ? "network" : "gemini_error";
     return offline(reason, r.reason);
   }
   return Response.json({
     source: "gemini",
     reason: null,
-    model: GEMINI_MODEL,
+    model: r.model,
     keywordIds: r.keywordIds,
     unknown: r.unknown,
     suggestions: [],
