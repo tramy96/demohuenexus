@@ -1,0 +1,408 @@
+{
+  "schema_version": "2.2",
+  "id": "lang-tu-duc",
+  "record": {
+    "data_origin": "real",
+    "is_published": false,
+    "created_by": "HUE NEXUS (bản mẫu do Claude soạn, chờ đội kiểm tra)",
+    "created_at": "2026-12-17",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "basic_info": {
+    "name_vi": {
+      "value": "Lăng Tự Đức",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "status": "cross_checked"
+    },
+    "name_alt": {
+      "value": "Khiêm Lăng",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "status": "cross_checked"
+    },
+    "category": {
+      "value": "lang_tam",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "status": "cross_checked"
+    },
+    "address": {
+      "value": "Thôn Thượng Ba, phường Thủy Xuân, thành phố Huế (đường Đoàn Nhữ Hải)",
+      "source_ids": [
+        "s8",
+        "s14"
+      ],
+      "status": "cross_checked",
+      "note": "Hai nguồn khớp 'phường Thủy Xuân'; tên đường chỉ có ở s8. Nguồn s9 ghi cách gọi cũ 'xã Thủy Xuân' (mâu thuẫn do đổi địa giới). Vẫn cần xem bảng hiệu hoặc trang chính thức khi khảo sát.",
+      "conflict_source_ids": [
+        "s9"
+      ]
+    },
+    "coordinates": {
+      "value": {
+        "lat": 16.432,
+        "lng": 107.566
+      },
+      "source_ids": [
+        "s1"
+      ],
+      "status": "from_document",
+      "note": "Tọa độ UNESCO chỉ có 3 chữ số thập phân (sai số hàng trăm mét). Khi khảo sát, lấy lại điểm cổng chính bằng GPS hoặc OpenStreetMap."
+    }
+  },
+  "heritage_value": {
+    "heritage_rank": {
+      "value": "unesco_world_heritage",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "status": "cross_checked",
+      "note": "Là một thành phần của Quần thể di tích Cố đô Huế, UNESCO ghi danh năm 1993."
+    },
+    "unesco_ref": {
+      "value": "678",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "status": "cross_checked",
+      "note": "Mã 678 là của cả Quần thể, không phải riêng Lăng Tự Đức."
+    },
+    "period_built": {
+      "value": "1864–1867 (các hạng mục chính)",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "status": "from_document",
+      "note": "Hai nguồn khớp 1864–1867; nguồn s12 ghi hoàn thành năm 1873 (mâu thuẫn), chưa đối chiếu được nên để ở mức tài liệu.",
+      "conflict_source_ids": [
+        "s12"
+      ]
+    },
+    "historical_context": {
+      "value": "Khiêm Lăng vừa là lăng mộ vừa là nơi nghỉ ngơi, ẩn dật khi còn sống của vua Tự Đức, vị vua thứ tư triều Nguyễn.",
+      "source_ids": [
+        "s4"
+      ],
+      "status": "from_document"
+    }
+  },
+  "spatial_features": {
+    "setting": {
+      "value": [
+        "outdoor",
+        "indoor"
+      ],
+      "source_ids": [
+        "s7",
+        "s8"
+      ],
+      "status": "from_document",
+      "note": "Khu có hồ, đồi thông và nhiều công trình có mái. Chưa biết bên trong công trình có được quay hay không."
+    },
+    "landscape_tags": {
+      "value": [
+        {
+          "tag": "mat_nuoc",
+          "level": 2
+        },
+        {
+          "tag": "doi_nui",
+          "level": 1
+        },
+        {
+          "tag": "cay_xanh",
+          "level": 1
+        },
+        {
+          "tag": "cau_loi_di",
+          "level": 1
+        },
+        {
+          "tag": "hanh_lang_cong",
+          "level": 1
+        }
+      ],
+      "source_ids": [
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "status": "from_document",
+      "note": "Chỉ ghi những gì tài liệu nhắc tới (hồ Lưu Khiêm, đồi thông, 3 cây cầu, cổng Khiêm Cung). Không có tag không có nghĩa là địa điểm không có."
+    },
+    "architecture_notes": {
+      "value": "Quần thể rộng hơn 12 ha, gần 50 công trình quanh hồ Lưu Khiêm; nổi bật có Khiêm Cung môn, Xung Khiêm tạ, Dũ Khiêm tạ, điện Hòa Khiêm, điện Lương Khiêm. Di tích đã được số hóa 3D năm 2018 (Trung tâm Bảo tồn phối hợp Seagate và CyArk).",
+      "source_ids": [
+        "s6",
+        "s7",
+        "s8",
+        "s15"
+      ],
+      "status": "from_document"
+    },
+    "area_ha": {
+      "value": 12.99,
+      "source_ids": [
+        "s1"
+      ],
+      "status": "from_document",
+      "note": "Diện tích phần tài sản theo UNESCO."
+    }
+  },
+  "cinematic_features": {
+    "scene_types": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    },
+    "style_tags": {
+      "value": [
+        {
+          "tag": "cung_dinh",
+          "level": 1
+        },
+        {
+          "tag": "co_kinh",
+          "level": 1
+        }
+      ],
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "status": "from_document",
+      "note": "TAG SUY RA: 'cung_dinh' từ việc là nơi nghỉ của hoàng đế; 'co_kinh' từ niên đại 1864–1867. Đội cần xác nhận bằng ảnh thực tế khi khảo sát."
+    },
+    "mood_tags": {
+      "value": [
+        {
+          "tag": "tho_mong",
+          "level": 1
+        },
+        {
+          "tag": "yen_tinh",
+          "level": 1
+        }
+      ],
+      "source_ids": [
+        "s6",
+        "s11"
+      ],
+      "status": "from_document",
+      "note": "Theo mô tả của báo chí/du lịch. Độ yên tĩnh thực tế (tiếng khách, tiếng xe) phải đo khi khảo sát."
+    },
+    "best_times": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    },
+    "cast_scale": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    }
+  },
+  "production_conditions": {
+    "access_level": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    },
+    "visitor_density": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    },
+    "noise_level": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    },
+    "managing_unit": {
+      "value": "Trung tâm Bảo tồn Di tích Cố đô Huế",
+      "source_ids": [
+        "s10",
+        "s14"
+      ],
+      "status": "cross_checked",
+      "note": "Đội sẽ liên hệ Trung tâm để xác nhận (ghi nhận 17/12/2026)."
+    },
+    "parking": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    },
+    "power": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    },
+    "drone_policy": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    },
+    "filming_notes": {
+      "value": "Di tích đang được trùng tu theo kế hoạch đến tháng 10/2027. Cần hỏi Trung tâm Bảo tồn khu vực nào đang thi công trước khi lên lịch quay.",
+      "source_ids": [
+        "s13",
+        "s14"
+      ],
+      "status": "from_document",
+      "note": "Đội sẽ liên hệ Trung tâm Bảo tồn Di tích Cố đô Huế để xác nhận (ghi nhận 17/12/2026)."
+    }
+  },
+  "media_sources": {
+    "photos": [],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Complex of Hué Monuments - dữ liệu tài sản (tọa độ, diện tích từng thành phần)",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/document/217106",
+        "type": "official_international",
+        "reliability": "high",
+        "accessed_at": "2026-12-17"
+      },
+      {
+        "id": "s2",
+        "title": "Complex of Hué Monuments - tài liệu & bản đồ (Tu Duc Tomb là một thành phần, ghi danh 1993)",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/678/documents",
+        "type": "official_international",
+        "reliability": "high",
+        "accessed_at": "2026-12-17"
+      },
+      {
+        "id": "s3",
+        "title": "Decision 17 COM XI - Inscription: The Complex of Hue Monuments (Vietnam), số 678",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/decisions/?id_decision=3361",
+        "type": "official_international",
+        "reliability": "high",
+        "accessed_at": "2026-12-17"
+      },
+      {
+        "id": "s4",
+        "title": "Lăng Tự Đức ở Huế: lịch sử, lộ trình tham quan",
+        "publisher": "vietnamtourism.com",
+        "url": "https://www.vietnamtourism.com/vi/lang-tu-duc-o-hue-lich-su-lo-trinh-tham-quan-ve-va-nhung-loi",
+        "type": "travel_site",
+        "reliability": "medium",
+        "accessed_at": "2026-12-17"
+      },
+      {
+        "id": "s5",
+        "title": "Tomb of Tự Đức",
+        "publisher": "Wikipedia (tiếng Anh)",
+        "url": "https://en.wikipedia.org/wiki/Tomb_of_T%E1%BB%B1_%C4%90%E1%BB%A9c",
+        "type": "encyclopedia",
+        "reliability": "low",
+        "accessed_at": "2026-12-17"
+      },
+      {
+        "id": "s6",
+        "title": "Trùng tu lăng Tự Đức",
+        "publisher": "Báo Tuổi Trẻ",
+        "url": "https://tuoitre.vn/trung-tu-lang-tu-duc-549671.htm",
+        "type": "news",
+        "reliability": "medium",
+        "accessed_at": "2026-12-17"
+      },
+      {
+        "id": "s7",
+        "title": "Lăng Tự Đức - Di sản trong quần thể Cố đô Huế",
+        "publisher": "Diễn đàn Doanh nghiệp",
+        "url": "https://diendandoanhnghiep.vn/lang-tu-duc-di-san-trong-quan-the-co-do-hue-10038369.html",
+        "type": "news",
+        "reliability": "medium",
+        "accessed_at": "2026-12-17"
+      },
+      {
+        "id": "s8",
+        "title": "Lăng Tự Đức (cẩm nang du lịch Vietnam Airlines)",
+        "publisher": "Vietnam Airlines",
+        "url": "https://www.vietnamairlines.com/us/vi/plan-book/travel/travel-guide/lang-tu-duc",
+        "type": "travel_site",
+        "reliability": "low",
+        "accessed_at": "2026-12-17"
+      },
+      {
+        "id": "s9",
+        "title": "Một ngày tháng 3 ở Khiêm Lăng",
+        "publisher": "VnEconomy",
+        "url": "https://vneconomy.vn/mot-ngay-thang-3-o-khiem-lang.htm",
+        "type": "news",
+        "reliability": "medium",
+        "accessed_at": "2026-12-17"
+      },
+      {
+        "id": "s10",
+        "title": "The Riotous History of The Tu Duc Tomb",
+        "publisher": "Google Arts & Culture (CyArk)",
+        "url": "https://artsandculture.google.com/story/HQVhC-OEREiQXQ",
+        "type": "encyclopedia",
+        "reliability": "medium",
+        "accessed_at": "2026-12-17"
+      },
+      {
+        "id": "s11",
+        "title": "The 'beautiful' tomb of the poet king of the Nguyen Dynasty",
+        "publisher": "VnTravelLive",
+        "url": "https://vntravellive.com/en/lang-mo-son-thuy-huu-tinh-cua-ong-vua-thi-si-thoi-nguyen-d38420.html",
+        "type": "travel_site",
+        "reliability": "low",
+        "accessed_at": "2026-12-17"
+      },
+      {
+        "id": "s13",
+        "title": "Hơn 99 tỉ đồng tu bổ, phục hồi các công trình tại di tích lăng vua Tự Đức",
+        "publisher": "Báo Văn hóa",
+        "url": "https://baovanhoa.vn/van-hoa/hon-99-ti-dong-tu-bo-phuc-hoi-cac-cong-trinh-tai-di-tich-lang-vua-tu-duc-100783.html",
+        "type": "news",
+        "reliability": "medium",
+        "accessed_at": "2026-12-17"
+      },
+      {
+        "id": "s14",
+        "title": "Ngắm lăng vua Tự Đức đang được trùng tu với kinh phí gần 100 tỷ đồng",
+        "publisher": "Báo Đại Đoàn Kết",
+        "url": "https://daidoanket.vn/ngam-lang-vua-tu-duc-dang-duoc-trung-tu-voi-kinh-phi-gan-100-ty-dong-10289332.html",
+        "type": "news",
+        "reliability": "medium",
+        "accessed_at": "2026-12-17"
+      },
+      {
+        "id": "s15",
+        "title": "Lăng Tự Đức được Google số hóa 3D",
+        "publisher": "Đài Á Châu Tự Do (RFA)",
+        "url": "https://www.rfa.org/vietnamese/news/vietnamnews/tuduc-mosolee-virtualized-04192019083820.html",
+        "type": "news",
+        "reliability": "medium",
+        "accessed_at": "2026-12-17"
+      },
+      {
+        "id": "s12",
+        "title": "Lăng Tự Đức Huế (VinWonders)",
+        "publisher": "VinWonders",
+        "url": "https://vinwonders.com/vi/bai-viet-du-lich/lang-tu-duc-hue/",
+        "type": "travel_site",
+        "reliability": "low",
+        "accessed_at": "2026-12-17"
+      }
+    ],
+    "updated_at": "2026-12-17"
+  }
+}

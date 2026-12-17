@@ -1,0 +1,1712 @@
+{
+  "schema_version": "2.2",
+  "generated_at": "2026-12-17",
+  "places": [
+    {
+      "schema_version": "2.2",
+      "id": "lang-tu-duc",
+      "record": {
+        "data_origin": "real",
+        "is_published": false,
+        "created_by": "HUE NEXUS (bản mẫu do Claude soạn, chờ đội kiểm tra)",
+        "created_at": "2026-12-17",
+        "reviewed_by": null,
+        "reviewed_at": null
+      },
+      "media_sources": {
+        "photos": [],
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Complex of Hué Monuments - dữ liệu tài sản (tọa độ, diện tích từng thành phần)",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/document/217106",
+            "type": "official_international",
+            "reliability": "high",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s2",
+            "title": "Complex of Hué Monuments - tài liệu & bản đồ (Tu Duc Tomb là một thành phần, ghi danh 1993)",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/list/678/documents",
+            "type": "official_international",
+            "reliability": "high",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s3",
+            "title": "Decision 17 COM XI - Inscription: The Complex of Hue Monuments (Vietnam), số 678",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/decisions/?id_decision=3361",
+            "type": "official_international",
+            "reliability": "high",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s4",
+            "title": "Lăng Tự Đức ở Huế: lịch sử, lộ trình tham quan",
+            "publisher": "vietnamtourism.com",
+            "url": "https://www.vietnamtourism.com/vi/lang-tu-duc-o-hue-lich-su-lo-trinh-tham-quan-ve-va-nhung-loi",
+            "type": "travel_site",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s5",
+            "title": "Tomb of Tự Đức",
+            "publisher": "Wikipedia (tiếng Anh)",
+            "url": "https://en.wikipedia.org/wiki/Tomb_of_T%E1%BB%B1_%C4%90%E1%BB%A9c",
+            "type": "encyclopedia",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s6",
+            "title": "Trùng tu lăng Tự Đức",
+            "publisher": "Báo Tuổi Trẻ",
+            "url": "https://tuoitre.vn/trung-tu-lang-tu-duc-549671.htm",
+            "type": "news",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s7",
+            "title": "Lăng Tự Đức - Di sản trong quần thể Cố đô Huế",
+            "publisher": "Diễn đàn Doanh nghiệp",
+            "url": "https://diendandoanhnghiep.vn/lang-tu-duc-di-san-trong-quan-the-co-do-hue-10038369.html",
+            "type": "news",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s8",
+            "title": "Lăng Tự Đức (cẩm nang du lịch Vietnam Airlines)",
+            "publisher": "Vietnam Airlines",
+            "url": "https://www.vietnamairlines.com/us/vi/plan-book/travel/travel-guide/lang-tu-duc",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s9",
+            "title": "Một ngày tháng 3 ở Khiêm Lăng",
+            "publisher": "VnEconomy",
+            "url": "https://vneconomy.vn/mot-ngay-thang-3-o-khiem-lang.htm",
+            "type": "news",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s10",
+            "title": "The Riotous History of The Tu Duc Tomb",
+            "publisher": "Google Arts & Culture (CyArk)",
+            "url": "https://artsandculture.google.com/story/HQVhC-OEREiQXQ",
+            "type": "encyclopedia",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s11",
+            "title": "The 'beautiful' tomb of the poet king of the Nguyen Dynasty",
+            "publisher": "VnTravelLive",
+            "url": "https://vntravellive.com/en/lang-mo-son-thuy-huu-tinh-cua-ong-vua-thi-si-thoi-nguyen-d38420.html",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s13",
+            "title": "Hơn 99 tỉ đồng tu bổ, phục hồi các công trình tại di tích lăng vua Tự Đức",
+            "publisher": "Báo Văn hóa",
+            "url": "https://baovanhoa.vn/van-hoa/hon-99-ti-dong-tu-bo-phuc-hoi-cac-cong-trinh-tai-di-tich-lang-vua-tu-duc-100783.html",
+            "type": "news",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s14",
+            "title": "Ngắm lăng vua Tự Đức đang được trùng tu với kinh phí gần 100 tỷ đồng",
+            "publisher": "Báo Đại Đoàn Kết",
+            "url": "https://daidoanket.vn/ngam-lang-vua-tu-duc-dang-duoc-trung-tu-voi-kinh-phi-gan-100-ty-dong-10289332.html",
+            "type": "news",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s15",
+            "title": "Lăng Tự Đức được Google số hóa 3D",
+            "publisher": "Đài Á Châu Tự Do (RFA)",
+            "url": "https://www.rfa.org/vietnamese/news/vietnamnews/tuduc-mosolee-virtualized-04192019083820.html",
+            "type": "news",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s12",
+            "title": "Lăng Tự Đức Huế (VinWonders)",
+            "publisher": "VinWonders",
+            "url": "https://vinwonders.com/vi/bai-viet-du-lich/lang-tu-duc-hue/",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "updated_at": "2026-12-17"
+      },
+      "basic_info": {
+        "name_vi": {
+          "value": "Lăng Tự Đức",
+          "source_ids": [
+            "s2",
+            "s4"
+          ],
+          "status": "cross_checked"
+        },
+        "name_alt": {
+          "value": "Khiêm Lăng",
+          "source_ids": [
+            "s4",
+            "s5"
+          ],
+          "status": "cross_checked"
+        },
+        "category": {
+          "value": "lang_tam",
+          "source_ids": [
+            "s2",
+            "s4"
+          ],
+          "status": "cross_checked"
+        },
+        "address": {
+          "value": "Thôn Thượng Ba, phường Thủy Xuân, thành phố Huế (đường Đoàn Nhữ Hải)",
+          "source_ids": [
+            "s8",
+            "s14"
+          ],
+          "status": "cross_checked",
+          "conflict_source_ids": [
+            "s9"
+          ],
+          "note": "Hai nguồn khớp 'phường Thủy Xuân'; tên đường chỉ có ở s8. Nguồn s9 ghi cách gọi cũ 'xã Thủy Xuân' (mâu thuẫn do đổi địa giới). Vẫn cần xem bảng hiệu hoặc trang chính thức khi khảo sát."
+        },
+        "coordinates": {
+          "value": {
+            "lat": 16.432,
+            "lng": 107.566
+          },
+          "source_ids": [
+            "s1"
+          ],
+          "status": "from_document",
+          "note": "Tọa độ UNESCO chỉ có 3 chữ số thập phân (sai số hàng trăm mét). Khi khảo sát, lấy lại điểm cổng chính bằng GPS hoặc OpenStreetMap."
+        }
+      },
+      "heritage_value": {
+        "heritage_rank": {
+          "value": "unesco_world_heritage",
+          "source_ids": [
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "status": "cross_checked",
+          "note": "Là một thành phần của Quần thể di tích Cố đô Huế, UNESCO ghi danh năm 1993."
+        },
+        "unesco_ref": {
+          "value": "678",
+          "source_ids": [
+            "s2",
+            "s3"
+          ],
+          "status": "cross_checked",
+          "note": "Mã 678 là của cả Quần thể, không phải riêng Lăng Tự Đức."
+        },
+        "period_built": {
+          "value": "1864–1867 (các hạng mục chính)",
+          "source_ids": [
+            "s4",
+            "s5"
+          ],
+          "status": "from_document",
+          "conflict_source_ids": [
+            "s12"
+          ],
+          "note": "Hai nguồn khớp 1864–1867; nguồn s12 ghi hoàn thành năm 1873 (mâu thuẫn), chưa đối chiếu được nên để ở mức tài liệu."
+        },
+        "historical_context": {
+          "value": "Khiêm Lăng vừa là lăng mộ vừa là nơi nghỉ ngơi, ẩn dật khi còn sống của vua Tự Đức, vị vua thứ tư triều Nguyễn.",
+          "source_ids": [
+            "s4"
+          ],
+          "status": "from_document"
+        }
+      },
+      "spatial_features": {
+        "setting": {
+          "value": [
+            "outdoor",
+            "indoor"
+          ],
+          "source_ids": [
+            "s7",
+            "s8"
+          ],
+          "status": "from_document",
+          "note": "Khu có hồ, đồi thông và nhiều công trình có mái. Chưa biết bên trong công trình có được quay hay không."
+        },
+        "landscape_tags": {
+          "value": [
+            {
+              "tag": "mat_nuoc",
+              "level": 2
+            },
+            {
+              "tag": "doi_nui",
+              "level": 1
+            },
+            {
+              "tag": "cay_xanh",
+              "level": 1
+            },
+            {
+              "tag": "cau_loi_di",
+              "level": 1
+            },
+            {
+              "tag": "hanh_lang_cong",
+              "level": 1
+            }
+          ],
+          "source_ids": [
+            "s7",
+            "s8",
+            "s9"
+          ],
+          "status": "from_document",
+          "note": "Chỉ ghi những gì tài liệu nhắc tới (hồ Lưu Khiêm, đồi thông, 3 cây cầu, cổng Khiêm Cung). Không có tag không có nghĩa là địa điểm không có."
+        },
+        "architecture_notes": {
+          "value": "Quần thể rộng hơn 12 ha, gần 50 công trình quanh hồ Lưu Khiêm; nổi bật có Khiêm Cung môn, Xung Khiêm tạ, Dũ Khiêm tạ, điện Hòa Khiêm, điện Lương Khiêm. Di tích đã được số hóa 3D năm 2018 (Trung tâm Bảo tồn phối hợp Seagate và CyArk).",
+          "source_ids": [
+            "s6",
+            "s7",
+            "s8",
+            "s15"
+          ],
+          "status": "from_document"
+        },
+        "area_ha": {
+          "value": 12.99,
+          "source_ids": [
+            "s1"
+          ],
+          "status": "from_document",
+          "note": "Diện tích phần tài sản theo UNESCO."
+        }
+      },
+      "cinematic_features": {
+        "scene_types": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "style_tags": {
+          "value": [
+            {
+              "tag": "cung_dinh",
+              "level": 1
+            },
+            {
+              "tag": "co_kinh",
+              "level": 1
+            }
+          ],
+          "source_ids": [
+            "s4",
+            "s5"
+          ],
+          "status": "from_document",
+          "note": "TAG SUY RA: 'cung_dinh' từ việc là nơi nghỉ của hoàng đế; 'co_kinh' từ niên đại 1864–1867. Đội cần xác nhận bằng ảnh thực tế khi khảo sát."
+        },
+        "mood_tags": {
+          "value": [
+            {
+              "tag": "tho_mong",
+              "level": 1
+            },
+            {
+              "tag": "yen_tinh",
+              "level": 1
+            }
+          ],
+          "source_ids": [
+            "s6",
+            "s11"
+          ],
+          "status": "from_document",
+          "note": "Theo mô tả của báo chí/du lịch. Độ yên tĩnh thực tế (tiếng khách, tiếng xe) phải đo khi khảo sát."
+        },
+        "best_times": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "cast_scale": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      },
+      "production_conditions": {
+        "access_level": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "visitor_density": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "noise_level": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "managing_unit": {
+          "value": "Trung tâm Bảo tồn Di tích Cố đô Huế",
+          "source_ids": [
+            "s10",
+            "s14"
+          ],
+          "status": "cross_checked",
+          "note": "Đội sẽ liên hệ Trung tâm để xác nhận (ghi nhận 17/12/2026)."
+        },
+        "parking": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "power": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "drone_policy": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "filming_notes": {
+          "value": "Di tích đang được trùng tu theo kế hoạch đến tháng 10/2027. Cần hỏi Trung tâm Bảo tồn khu vực nào đang thi công trước khi lên lịch quay.",
+          "source_ids": [
+            "s13",
+            "s14"
+          ],
+          "status": "from_document",
+          "note": "Đội sẽ liên hệ Trung tâm Bảo tồn Di tích Cố đô Huế để xác nhận (ghi nhận 17/12/2026)."
+        }
+      }
+    },
+    {
+      "schema_version": "2.2",
+      "id": "lang-minh-mang",
+      "record": {
+        "data_origin": "real",
+        "is_published": false,
+        "created_by": "HUE NEXUS (bản nháp do Claude soạn từ tài liệu, chờ đội kiểm tra)",
+        "created_at": "2026-12-17",
+        "reviewed_by": null,
+        "reviewed_at": null
+      },
+      "media_sources": {
+        "photos": [],
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Complex of Hué Monuments - dữ liệu tài sản (tọa độ, diện tích từng thành phần)",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/document/217106",
+            "type": "official_international",
+            "reliability": "high",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s2",
+            "title": "Lăng Minh Mạng ở Huế: lịch sử, điểm tham quan, vé và cách đi",
+            "publisher": "vietnamtourism.com",
+            "url": "https://www.vietnamtourism.com/vi/lang-minh-mang-o-hue-lich-su-diem-tham-quan-ve-va-cach-di",
+            "type": "travel_site",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s3",
+            "title": "Lăng Minh Mạng với nét đẹp truyền thống đậm đà màu sắc Nho giáo",
+            "publisher": "mia.vn",
+            "url": "https://mia.vn/cam-nang-du-lich/lang-minh-mang-voi-net-dep-truyen-thong-dam-da-mau-sac-nho-giao-2444",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s4",
+            "title": "Lăng Minh Mạng (cẩm nang du lịch Vietnam Airlines)",
+            "publisher": "Vietnam Airlines",
+            "url": "https://www.vietnamairlines.com/us/vi/plan-book/travel/travel-guide/lang-minh-mang",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s5",
+            "title": "Decision 17 COM XI - Inscription: The Complex of Hue Monuments (Vietnam), số 678",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/decisions/?id_decision=3361",
+            "type": "official_international",
+            "reliability": "high",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "updated_at": "2026-12-17"
+      },
+      "basic_info": {
+        "name_vi": {
+          "value": "Lăng Minh Mạng",
+          "source_ids": [
+            "s1",
+            "s2"
+          ],
+          "status": "cross_checked"
+        },
+        "name_alt": {
+          "value": "Hiếu Lăng",
+          "source_ids": [
+            "s2",
+            "s4"
+          ],
+          "status": "cross_checked"
+        },
+        "category": {
+          "value": "lang_tam",
+          "source_ids": [
+            "s1",
+            "s2"
+          ],
+          "status": "cross_checked"
+        },
+        "address": {
+          "value": "Núi Cẩm Kê (Cẩm Khê), gần ngã ba Bằng Lãng, Quốc lộ 49, khu vực xã Hương Thọ cũ, thành phố Huế (cách trung tâm khoảng 12 km)",
+          "source_ids": [
+            "s2",
+            "s3"
+          ],
+          "status": "cross_checked",
+          "conflict_source_ids": [
+            "s4"
+          ],
+          "note": "Tên đơn vị hành chính thay đổi sau sắp xếp 2025 nên các nguồn khác nhau (s4 ghi 'phường Long Hồ, quận Phú Xuân'). Cần xem bảng hiệu hoặc trang chính thức của Trung tâm Bảo tồn khi khảo sát."
+        },
+        "coordinates": {
+          "value": {
+            "lat": 16.388,
+            "lng": 107.569
+          },
+          "source_ids": [
+            "s1"
+          ],
+          "status": "from_document",
+          "note": "Tọa độ UNESCO chỉ có 3 chữ số thập phân. Khi khảo sát lấy lại điểm cổng chính bằng GPS."
+        }
+      },
+      "heritage_value": {
+        "heritage_rank": {
+          "value": "unesco_world_heritage",
+          "source_ids": [
+            "s1",
+            "s4"
+          ],
+          "status": "cross_checked",
+          "note": "Thành phần của Quần thể di tích Cố đô Huế, ghi danh năm 1993."
+        },
+        "unesco_ref": {
+          "value": "678",
+          "source_ids": [
+            "s5"
+          ],
+          "status": "from_document",
+          "note": "Mã 678 là của cả Quần thể, không phải riêng Lăng Minh Mạng."
+        },
+        "period_built": {
+          "value": "1840–1843",
+          "source_ids": [
+            "s2",
+            "s3"
+          ],
+          "status": "cross_checked",
+          "conflict_source_ids": [
+            "s4"
+          ],
+          "note": "Mốc khởi công khác nhau giữa các nguồn (s4 ghi vua chọn đất năm 1840, khởi công tháng 4/1841). Năm hoàn thành 1843 thì thống nhất."
+        },
+        "historical_context": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      },
+      "spatial_features": {
+        "setting": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "landscape_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "architecture_notes": {
+          "value": "Kiến trúc bố trí đối xứng hai bên trục Thần đạo dài khoảng 700 m.",
+          "source_ids": [
+            "s2",
+            "s4"
+          ],
+          "status": "cross_checked"
+        },
+        "area_ha": {
+          "value": 34.15,
+          "source_ids": [
+            "s1"
+          ],
+          "status": "from_document",
+          "note": "Diện tích phần tài sản theo UNESCO."
+        }
+      },
+      "cinematic_features": {
+        "scene_types": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "style_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "mood_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "best_times": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "cast_scale": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      },
+      "production_conditions": {
+        "access_level": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "visitor_density": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "noise_level": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "managing_unit": {
+          "value": "Trung tâm Bảo tồn Di tích Cố đô Huế",
+          "source_ids": [
+            "s1",
+            "s2"
+          ],
+          "status": "cross_checked",
+          "note": "UNESCO nêu Trung tâm là cơ quan quản lý cả Quần thể; trang du lịch dẫn thông tin vé và giờ mở cửa từ Trung tâm. Đội sẽ liên hệ Trung tâm để xác nhận."
+        },
+        "parking": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "power": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "drone_policy": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "filming_notes": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      }
+    },
+    {
+      "schema_version": "2.2",
+      "id": "chua-thien-mu",
+      "record": {
+        "data_origin": "real",
+        "is_published": false,
+        "created_by": "HUE NEXUS (bản nháp do Claude soạn từ tài liệu, chờ đội kiểm tra)",
+        "created_at": "2026-12-17",
+        "reviewed_by": null,
+        "reviewed_at": null
+      },
+      "media_sources": {
+        "photos": [],
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Complex of Hué Monuments - dữ liệu tài sản (tọa độ, diện tích từng thành phần)",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/document/217106",
+            "type": "official_international",
+            "reliability": "high",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s2",
+            "title": "Thien Mu Pagoda",
+            "publisher": "Wikipedia (tiếng Anh)",
+            "url": "https://en.wikipedia.com/wiki/Thien_Mu_Pagoda",
+            "type": "encyclopedia",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s3",
+            "title": "Chùa Thiên Mụ: cẩm nang đầy đủ về biểu tượng bên bờ sông Hương",
+            "publisher": "vietnamtourism.com",
+            "url": "https://www.vietnamtourism.com/vi/chua-thien-mu-cam-nang-ay-u-ve-bieu-tuong-ben-bo-song-huong",
+            "type": "travel_site",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s4",
+            "title": "Khám phá chùa Thiên Mụ linh thiêng và cổ kính nhất cố đô Huế",
+            "publisher": "mia.vn",
+            "url": "https://mia.vn/cam-nang-du-lich/kham-pha-chua-thien-mu-linh-thieng-va-co-kinh-nhat-co-do-hue-2262",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s5",
+            "title": "Decision 17 COM XI - Inscription: The Complex of Hue Monuments (Vietnam), số 678",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/decisions/?id_decision=3361",
+            "type": "official_international",
+            "reliability": "high",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "updated_at": "2026-12-17"
+      },
+      "basic_info": {
+        "name_vi": {
+          "value": "Chùa Thiên Mụ",
+          "source_ids": [
+            "s1",
+            "s2"
+          ],
+          "status": "cross_checked"
+        },
+        "name_alt": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "category": {
+          "value": "chua",
+          "source_ids": [
+            "s2",
+            "s3"
+          ],
+          "status": "cross_checked"
+        },
+        "address": {
+          "value": "Đường Nguyễn Phúc Nguyên, phường Kim Long, thành phố Huế (đồi Hà Khê, bờ trái sông Hương)",
+          "source_ids": [
+            "s3",
+            "s4"
+          ],
+          "status": "cross_checked",
+          "conflict_source_ids": [
+            "s2"
+          ],
+          "note": "Wikipedia ghi 'Hương Long' và một nguồn khác ghi 'Hương Hòa' - có thể là tên hành chính cũ. Cần đối chiếu khi khảo sát."
+        },
+        "coordinates": {
+          "value": {
+            "lat": 16.455,
+            "lng": 107.545
+          },
+          "source_ids": [
+            "s1"
+          ],
+          "status": "from_document",
+          "note": "Tọa độ UNESCO chỉ có 3 chữ số thập phân. Khi khảo sát lấy lại điểm cổng tam quan bằng GPS."
+        }
+      },
+      "heritage_value": {
+        "heritage_rank": {
+          "value": "unesco_world_heritage",
+          "source_ids": [
+            "s1"
+          ],
+          "status": "from_document",
+          "note": "Là một thành phần trong bảng tài sản của UNESCO (ghi danh 1993). Nên tìm thêm 1 nguồn để nâng lên 'đối chiếu'."
+        },
+        "unesco_ref": {
+          "value": "678",
+          "source_ids": [
+            "s5"
+          ],
+          "status": "from_document",
+          "note": "Mã 678 là của cả Quần thể, không phải riêng chùa."
+        },
+        "period_built": {
+          "value": "1601",
+          "source_ids": [
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "status": "cross_checked",
+          "note": "Do chúa Nguyễn Hoàng cho dựng."
+        },
+        "historical_context": {
+          "value": "Chùa do chúa Nguyễn Hoàng cho xây năm 1601 trên đồi Hà Khê, bên bờ trái sông Hương.",
+          "source_ids": [
+            "s2",
+            "s4"
+          ],
+          "status": "cross_checked"
+        }
+      },
+      "spatial_features": {
+        "setting": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "landscape_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "architecture_notes": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "area_ha": {
+          "value": 4.24,
+          "source_ids": [
+            "s1"
+          ],
+          "status": "from_document",
+          "note": "Diện tích phần tài sản theo UNESCO."
+        }
+      },
+      "cinematic_features": {
+        "scene_types": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "style_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "mood_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "best_times": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "cast_scale": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      },
+      "production_conditions": {
+        "access_level": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "visitor_density": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "noise_level": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "managing_unit": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data",
+          "note": "UNESCO nêu Trung tâm Bảo tồn quản lý cả Quần thể, nhưng chùa là nơi tu hành đang hoạt động nên chưa có nguồn nói rõ đơn vị quản lý trực tiếp. Đội cần hỏi."
+        },
+        "parking": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "power": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "drone_policy": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "filming_notes": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      }
+    },
+    {
+      "schema_version": "2.2",
+      "id": "dai-noi",
+      "record": {
+        "data_origin": "real",
+        "is_published": false,
+        "created_by": "HUE NEXUS (bản nháp do Claude soạn từ tài liệu, chờ đội kiểm tra)",
+        "created_at": "2026-12-17",
+        "reviewed_by": null,
+        "reviewed_at": null
+      },
+      "media_sources": {
+        "photos": [],
+        "sources": [
+          {
+            "id": "s1",
+            "title": "Complex of Hué Monuments - dữ liệu tài sản (tọa độ, diện tích từng thành phần)",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/document/217106",
+            "type": "official_international",
+            "reliability": "high",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s2",
+            "title": "Imperial City of Huế (Hue Citadel)",
+            "publisher": "Wikipedia (tiếng Anh)",
+            "url": "https://www.Wikipedia.org/wiki/Hue_Citadel",
+            "type": "encyclopedia",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s3",
+            "title": "Hoàng thành Huế (cẩm nang du lịch Vietnam Airlines)",
+            "publisher": "Vietnam Airlines",
+            "url": "https://www.vietnamairlines.com/lk/vi/plan-book/travel/travel-guide/hoang-thanh-hue",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s4",
+            "title": "Kinh thành Huế: lịch sử, những điểm tham quan và cách khám phá",
+            "publisher": "vietnamtourism.com",
+            "url": "https://www.vietnamtourism.com/vi/kinh-thanh-hue-lich-su-nhung-diem-tham-quan-va-cach-kham-pha",
+            "type": "travel_site",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s5",
+            "title": "Khám phá công trình kiến trúc đồ sộ Kinh thành Huế thời Nguyễn",
+            "publisher": "Vinpearl",
+            "url": "https://vinpearl.com/vi/kham-pha-cong-trinh-kien-truc-do-so-kinh-thanh-hue-thoi-nguyen",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s6",
+            "title": "Giới thiệu chương trình Đại Nội về đêm (2017)",
+            "publisher": "Sở Du lịch Thừa Thiên Huế",
+            "url": "https://sdl.thuathienhue.gov.vn/UploadFiles/TinTuc/2017/3/10/gtdai_noi_ve_dem.pdf",
+            "type": "official_vn",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s7",
+            "title": "Hue Citadel (Google Arts & Culture)",
+            "publisher": "Google Arts & Culture",
+            "url": "https://artsandculture.google.com/story/WQLy5ELTLuXLLQ",
+            "type": "encyclopedia",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s8",
+            "title": "Decision 17 COM XI - Inscription: The Complex of Hue Monuments (Vietnam), số 678",
+            "publisher": "UNESCO World Heritage Centre",
+            "url": "https://whc.unesco.org/en/decisions/?id_decision=3361",
+            "type": "official_international",
+            "reliability": "high",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "updated_at": "2026-12-17"
+      },
+      "basic_info": {
+        "name_vi": {
+          "value": "Đại Nội Huế",
+          "source_ids": [
+            "s3",
+            "s4"
+          ],
+          "status": "cross_checked"
+        },
+        "name_alt": {
+          "value": "Hoàng thành Huế",
+          "source_ids": [
+            "s2",
+            "s3"
+          ],
+          "status": "cross_checked"
+        },
+        "category": {
+          "value": "cung_dien",
+          "source_ids": [
+            "s3",
+            "s4"
+          ],
+          "status": "cross_checked"
+        },
+        "address": {
+          "value": "Đường 23 tháng 8, phường Thuận Hòa, thành phố Huế",
+          "source_ids": [
+            "s3",
+            "s4"
+          ],
+          "status": "cross_checked",
+          "conflict_source_ids": [
+            "s5"
+          ],
+          "note": "Hai nguồn du lịch khác ghi 'phường Phú Xuân' (tên hành chính khác). Cần đối chiếu khi khảo sát."
+        },
+        "coordinates": {
+          "value": {
+            "lat": 16.4697,
+            "lng": 107.5778
+          },
+          "source_ids": [
+            "s1",
+            "s2"
+          ],
+          "status": "cross_checked",
+          "note": "Đây là tọa độ của cả Kinh thành/Hoàng thành (UNESCO 16.469, 107.578; Wikipedia 16.46972, 107.57778), không phải điểm cổng Ngọ Môn. Khi khảo sát lấy lại điểm cổng vào bằng GPS."
+        }
+      },
+      "heritage_value": {
+        "heritage_rank": {
+          "value": "unesco_world_heritage",
+          "source_ids": [
+            "s1",
+            "s2"
+          ],
+          "status": "cross_checked",
+          "note": "Thuộc thành phần 'Kinh thành Huế, gồm Hoàng thành, Tử Cấm thành...' của Quần thể di tích Cố đô Huế (1993)."
+        },
+        "unesco_ref": {
+          "value": "678",
+          "source_ids": [
+            "s8"
+          ],
+          "status": "from_document",
+          "note": "Mã 678 là của cả Quần thể."
+        },
+        "period_built": {
+          "value": "1804–1833",
+          "source_ids": [
+            "s5",
+            "s7"
+          ],
+          "status": "from_document",
+          "note": "Khởi công 1804 dưới thời Gia Long (s7); hoàn thành 1833 dưới thời Minh Mạng (chỉ có ở s5). Cần thêm 1 nguồn cho mốc 1833."
+        },
+        "historical_context": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      },
+      "spatial_features": {
+        "setting": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "landscape_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "architecture_notes": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "area_ha": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      },
+      "cinematic_features": {
+        "scene_types": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "style_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "mood_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "best_times": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "cast_scale": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      },
+      "production_conditions": {
+        "access_level": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "visitor_density": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "noise_level": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "managing_unit": {
+          "value": "Trung tâm Bảo tồn Di tích Cố đô Huế",
+          "source_ids": [
+            "s1",
+            "s6"
+          ],
+          "status": "cross_checked",
+          "note": "Đội sẽ liên hệ Trung tâm để xác nhận."
+        },
+        "parking": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "power": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "drone_policy": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "filming_notes": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      }
+    },
+    {
+      "schema_version": "2.2",
+      "id": "cung-an-dinh",
+      "record": {
+        "data_origin": "real",
+        "is_published": false,
+        "created_by": "HUE NEXUS (bản nháp do Claude soạn từ tài liệu, chờ đội kiểm tra)",
+        "created_at": "2026-12-17",
+        "reviewed_by": null,
+        "reviewed_at": null
+      },
+      "media_sources": {
+        "photos": [],
+        "sources": [
+          {
+            "id": "s2",
+            "title": "Cung An Định (cẩm nang du lịch Vietnam Airlines, bản kr)",
+            "publisher": "Vietnam Airlines",
+            "url": "https://www.vietnamairlines.com/kr/vi/plan-book/travel/travel-guide/cung-an-dinh",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s3",
+            "title": "Thừa Thiên Huế: Chính phủ Pháp viện trợ gần 850 triệu tu bổ mái Khải Tường lâu",
+            "publisher": "vufo.org.vn",
+            "url": "https://vufo.org.vn/Thua-Thien-Hue-Chinh-phu-Phap-vien-tro-gan-850-trieu-tu-bo-mai-Khai-Tuong-lau-10-97365.html?lang=vn",
+            "type": "news",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s4",
+            "title": "Đề án thí điểm xã hội hóa khai thác di tích Cung An Định: Sẽ mở ra nhiều triển vọng",
+            "publisher": "Báo Văn hóa",
+            "url": "https://baovanhoa.vn/se-mo-ra-nhieu-trien-vong-123809.html",
+            "type": "news",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s5",
+            "title": "Huế thu phí tham quan riêng cho Bảo tàng Cổ vật cung đình, không hạ giá vé Đại Nội",
+            "publisher": "Báo Tuổi Trẻ",
+            "url": "https://tuoitre.vn/hue-thu-phi-tham-quan-rieng-cho-bao-tang-co-vat-cung-dinh-khong-ha-gia-ve-tham-quan-dai-noi-2023040110455438.htm",
+            "type": "news",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s6",
+            "title": "TP Huế miễn phí tham quan cung An Định",
+            "publisher": "Báo Đầu tư",
+            "url": "https://baodautu.vn/tp-hue-mien-phi-tham-quan-cung-an-dinh-d11665.html",
+            "type": "news",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s7",
+            "title": "Khám phá cung An Định Huế",
+            "publisher": "VinWonders",
+            "url": "https://vinwonders.com/vi/wonderpedia/news/kham-pha-cung-an-dinh-hue/",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s8",
+            "title": "Cung An Định ở Huế: lịch sử, điểm tham quan và cách đi lại",
+            "publisher": "vietnamtourism.com",
+            "url": "https://www.vietnamtourism.com/vi/cung-an-dinh-o-hue-lich-su-diem-tham-quan-va-cach-di-lai",
+            "type": "travel_site",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s9",
+            "title": "Cung An Định (cẩm nang du lịch Vietnam Airlines, bản us)",
+            "publisher": "Vietnam Airlines",
+            "url": "https://www.vietnamairlines.com/us/vi/plan-book/travel/travel-guide/cung-an-dinh",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "updated_at": "2026-12-17"
+      },
+      "basic_info": {
+        "name_vi": {
+          "value": "Cung An Định",
+          "source_ids": [
+            "s2",
+            "s3"
+          ],
+          "status": "cross_checked"
+        },
+        "name_alt": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "category": {
+          "value": "cung_dien",
+          "source_ids": [
+            "s2",
+            "s4"
+          ],
+          "status": "cross_checked"
+        },
+        "address": {
+          "value": "179B Phan Đình Phùng, thành phố Huế (bờ bắc sông An Cựu)",
+          "source_ids": [
+            "s2",
+            "s3"
+          ],
+          "status": "cross_checked",
+          "conflict_source_ids": [
+            "s5",
+            "s8"
+          ],
+          "note": "Số nhà không thống nhất: 'số 179' ở vietnamtourism.com (s8), '97' ở báo Tuổi Trẻ 2023 (s5). Cần xem bảng hiệu hoặc trang chính thức. Tên phường trong s2 là cách gọi cũ nên không ghi vào giá trị."
+        },
+        "coordinates": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      },
+      "heritage_value": {
+        "heritage_rank": {
+          "value": "national",
+          "source_ids": [
+            "s4"
+          ],
+          "status": "from_document",
+          "conflict_source_ids": [
+            "s9"
+          ],
+          "note": "Báo Văn hóa: là di tích nằm NGOÀI Quần thể di tích Cố đô Huế, đã xếp hạng di tích quốc gia. Cẩm nang Vietnam Airlines (s9) lại ghi là một phần của Quần thể được UNESCO công nhận; bảng thành phần của UNESCO không liệt kê An Định riêng. Đội cần hỏi Trung tâm Bảo tồn."
+        },
+        "unesco_ref": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "period_built": {
+          "value": "1917 (cải tạo từ phủ Phụng Hóa xây năm 1902)",
+          "source_ids": [
+            "s2",
+            "s3"
+          ],
+          "status": "cross_checked",
+          "conflict_source_ids": [
+            "s9"
+          ],
+          "note": "Một số nguồn ghi công trình hoàn tất năm 1919 (s9)."
+        },
+        "historical_context": {
+          "value": "Nguồn gốc là phủ Phụng Hóa (1902, thời Đồng Khánh); vua Khải Định cải tạo thành cung An Định theo kiến trúc Đông-Tây kết hợp; sau này là nơi ở của gia đình vua Bảo Đại.",
+          "source_ids": [
+            "s2",
+            "s9"
+          ],
+          "status": "cross_checked"
+        }
+      },
+      "spatial_features": {
+        "setting": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "landscape_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "architecture_notes": {
+          "value": "Các hạng mục gồm bến thuyền, cổng chính, đình Trung Lập, lầu Khải Tường, nhà hát Cửu Tư Đài, chuồng thú, hồ nước; kiến trúc Đông-Tây kết hợp.",
+          "source_ids": [
+            "s6",
+            "s2"
+          ],
+          "status": "cross_checked"
+        },
+        "area_ha": {
+          "value": 2.3463,
+          "source_ids": [
+            "s7"
+          ],
+          "status": "from_document",
+          "note": "Nguồn ghi 23.463 m2. Chỉ 1 nguồn du lịch."
+        }
+      },
+      "cinematic_features": {
+        "scene_types": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "style_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "mood_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "best_times": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "cast_scale": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      },
+      "production_conditions": {
+        "access_level": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "visitor_density": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "noise_level": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "managing_unit": {
+          "value": "Trung tâm Bảo tồn Di tích Cố đô Huế",
+          "source_ids": [
+            "s3",
+            "s4",
+            "s5"
+          ],
+          "status": "cross_checked",
+          "note": "Đội sẽ liên hệ Trung tâm để xác nhận."
+        },
+        "parking": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "power": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "drone_policy": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "filming_notes": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      }
+    },
+    {
+      "schema_version": "2.2",
+      "id": "nha-vuon-an-hien",
+      "record": {
+        "data_origin": "real",
+        "is_published": false,
+        "created_by": "HUE NEXUS (bản nháp do Claude soạn từ tài liệu, chờ đội kiểm tra)",
+        "created_at": "2026-12-17",
+        "reviewed_by": null,
+        "reviewed_at": null
+      },
+      "media_sources": {
+        "photos": [],
+        "sources": [
+          {
+            "id": "s1",
+            "title": "An Hien garden house",
+            "publisher": "Cổng thông tin du lịch Huế (hue.gov.vn)",
+            "url": "https://hue.gov.vn/Visitor/Visitor-detail/tid/An-Hien-garden-house/newsid/711A2B93-EF30-4A68-922C-AB8800F29ABC/cid/762B5153-AB77-401B-A4DB-A854010B2BB1",
+            "type": "official_vn",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s2",
+            "title": "Thăm ngôi nhà vườn đặc sắc nhất xứ Huế",
+            "publisher": "Báo Tuổi Trẻ",
+            "url": "https://tuoitre.vn/tham-ngoi-nha-vuon-dac-sac-nhat-xu-hue-20190529170452431.htm",
+            "type": "news",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s3",
+            "title": "Nhà vườn An Hiên",
+            "publisher": "VinWonders",
+            "url": "https://vinwonders.com/vi/wonderpedia/news/nha-vuon-an-hien/",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s4",
+            "title": "Tìm về chút hương xưa tại nhà vườn An Hiên",
+            "publisher": "mia.vn",
+            "url": "https://mia.vn/cam-nang-du-lich/tim-ve-chut-huong-xua-tai-nha-vuon-an-hien-chon-binh-yen-xu-hue-2437",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s5",
+            "title": "Nét thanh bình của nhà vườn phố Huế",
+            "publisher": "Znews",
+            "url": "https://znews.vn/net-thanh-binh-cua-nha-vuon-pho-hue-post437937.html",
+            "type": "news",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s6",
+            "title": "Gìn giữ nhà vườn xứ Huế",
+            "publisher": "Báo Nhân Dân",
+            "url": "https://nhandan.vn/gin-giu-nha-vuon-xu-hue-post631938.html",
+            "type": "news",
+            "reliability": "medium",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s7",
+            "title": "Khám phá Nhà vườn An Hiên - Kiệt tác kiến trúc nhà rường Huế",
+            "publisher": "Jungle Boss Tours",
+            "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/nha-vuon-an-hien",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          },
+          {
+            "id": "s8",
+            "title": "Ngỡ ngàng vẻ đẹp nhà vườn An Hiên Huế",
+            "publisher": "Vinpearl",
+            "url": "https://vinpearl.com/vi/ngo-ngang-ve-dep-nha-vuon-an-hien-hue-tinh-hoa-di-san-giua-long-co-do",
+            "type": "travel_site",
+            "reliability": "low",
+            "accessed_at": "2026-12-17"
+          }
+        ],
+        "updated_at": "2026-12-17"
+      },
+      "basic_info": {
+        "name_vi": {
+          "value": "Nhà vườn An Hiên",
+          "source_ids": [
+            "s1",
+            "s2"
+          ],
+          "status": "cross_checked"
+        },
+        "name_alt": {
+          "value": "Phủ An Hiên",
+          "source_ids": [
+            "s2"
+          ],
+          "status": "from_document",
+          "note": "Tên gốc khi do quan Phạm Đăng Thập xây dựng, theo Báo Tuổi Trẻ."
+        },
+        "category": {
+          "value": "nha_vuon",
+          "source_ids": [
+            "s1",
+            "s2"
+          ],
+          "status": "cross_checked"
+        },
+        "address": {
+          "value": "58 Nguyễn Phúc Nguyên, phường Kim Long, thành phố Huế (cách chùa Thiên Mụ khoảng 500 m)",
+          "source_ids": [
+            "s1",
+            "s7"
+          ],
+          "status": "cross_checked",
+          "conflict_source_ids": [
+            "s4"
+          ],
+          "note": "Một nguồn ghi 'xã Hương Long' (tên hành chính khác, s4)."
+        },
+        "coordinates": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      },
+      "heritage_value": {
+        "heritage_rank": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "unesco_ref": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "period_built": {
+          "value": "Cuối thế kỷ 19",
+          "source_ids": [
+            "s2",
+            "s8"
+          ],
+          "status": "cross_checked"
+        },
+        "historical_context": {
+          "value": "Nguyên là phủ An Hiên do quan Phạm Đăng Thập xây cuối thế kỷ 19; bà Đào Thị Xuân Yến sống tại đây lâu nhất (1936–1997); công ty khách sạn Silk Path mua lại năm 2018.",
+          "source_ids": [
+            "s2",
+            "s3"
+          ],
+          "status": "cross_checked",
+          "conflict_source_ids": [
+            "s7",
+            "s8"
+          ],
+          "note": "Các nguồn mâu thuẫn về chủ đầu tiên (s7/s8 ghi dinh thự của một công chúa) và năm ông Nguyễn Đình Chi mua (1934 hoặc 1936). Chưa dùng làm dữ liệu quyết định."
+        }
+      },
+      "spatial_features": {
+        "setting": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "landscape_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "architecture_notes": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "area_ha": {
+          "value": 0.4608,
+          "source_ids": [
+            "s4",
+            "s5"
+          ],
+          "status": "cross_checked",
+          "conflict_source_ids": [
+            "s6"
+          ],
+          "note": "Báo Nhân Dân ghi gần 6.000 m2 (mâu thuẫn)."
+        }
+      },
+      "cinematic_features": {
+        "scene_types": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "style_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "mood_tags": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "best_times": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "cast_scale": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      },
+      "production_conditions": {
+        "access_level": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "visitor_density": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "noise_level": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "managing_unit": {
+          "value": "Công ty khách sạn Silk Path (chủ sở hữu từ năm 2018)",
+          "source_ids": [
+            "s3"
+          ],
+          "status": "from_document",
+          "note": "Chỉ 1 nguồn. Cần xác nhận hiện nay ai là bên cho phép quay."
+        },
+        "parking": {
+          "value": true,
+          "source_ids": [
+            "s4"
+          ],
+          "status": "from_document",
+          "note": "Nguồn nói có chỗ đậu xe quanh nhà vườn nhưng thường không có người trông giữ. Chỉ 1 nguồn du lịch; cần kiểm tra sức chứa và xe lớn khi khảo sát."
+        },
+        "power": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "drone_policy": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        },
+        "filming_notes": {
+          "value": null,
+          "source_ids": [],
+          "status": "no_data"
+        }
+      }
+    }
+  ]
+}

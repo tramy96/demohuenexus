@@ -1,0 +1,1327 @@
+{
+  "version": "2.2",
+  "note": "Mỗi cụm từ chỉ thuộc về MỘT từ khóa chuẩn. synonyms_khong_dau được SINH TỰ ĐỘNG từ synonyms, đừng sửa tay.",
+  "groups": [
+    {
+      "id": "loai_canh",
+      "label_vi": "Loại cảnh quay",
+      "weight": 25,
+      "profile_path": "cinematic_features.scene_types",
+      "keywords": [
+        {
+          "id": "doi_thoai",
+          "label_vi": "Đối thoại",
+          "synonyms": [
+            "đối thoại",
+            "trò chuyện",
+            "nói chuyện",
+            "hội thoại",
+            "tâm sự",
+            "đàm đạo"
+          ],
+          "synonyms_khong_dau": [
+            "dam dao",
+            "doi thoai",
+            "hoi thoai",
+            "noi chuyen",
+            "tam su",
+            "tro chuyen"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "doc_thoai",
+          "label_vi": "Độc thoại / suy tư",
+          "synonyms": [
+            "độc thoại",
+            "suy tư",
+            "trầm tư",
+            "nội tâm",
+            "ngẫm nghĩ"
+          ],
+          "synonyms_khong_dau": [
+            "doc thoai",
+            "ngam nghi",
+            "noi tam",
+            "suy tu",
+            "tram tu"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "tinh_cam",
+          "label_vi": "Cảnh tình cảm",
+          "synonyms": [
+            "cảnh tình cảm",
+            "hẹn hò",
+            "tỏ tình",
+            "yêu đương",
+            "tình yêu"
+          ],
+          "synonyms_khong_dau": [
+            "canh tinh cam",
+            "hen ho",
+            "tinh yeu",
+            "to tinh",
+            "yeu duong"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "co_trang",
+          "label_vi": "Cổ trang / dã sử",
+          "synonyms": [
+            "cổ trang",
+            "dã sử",
+            "phim lịch sử",
+            "phim cung đình",
+            "cảnh vua chúa",
+            "thời phong kiến",
+            "thời xưa",
+            "phim xưa"
+          ],
+          "synonyms_khong_dau": [
+            "canh vua chua",
+            "co trang",
+            "da su",
+            "phim cung dinh",
+            "phim lich su",
+            "phim xua",
+            "thoi phong kien",
+            "thoi xua"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "nghi_le",
+          "label_vi": "Nghi lễ / lễ hội",
+          "synonyms": [
+            "nghi lễ",
+            "lễ hội",
+            "tế lễ",
+            "cúng tế",
+            "lễ rước",
+            "nghi thức",
+            "đám rước"
+          ],
+          "synonyms_khong_dau": [
+            "cung te",
+            "dam ruoc",
+            "le hoi",
+            "le ruoc",
+            "nghi le",
+            "nghi thuc",
+            "te le"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "hanh_dong",
+          "label_vi": "Hành động",
+          "synonyms": [
+            "hành động",
+            "rượt đuổi",
+            "đánh nhau",
+            "võ thuật",
+            "chiến đấu"
+          ],
+          "synonyms_khong_dau": [
+            "chien dau",
+            "danh nhau",
+            "hanh dong",
+            "ruot duoi",
+            "vo thuat"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "mv_anh",
+          "label_vi": "MV / chụp ảnh",
+          "synonyms": [
+            "quay mv",
+            "mv",
+            "chụp ảnh",
+            "ảnh cưới",
+            "chụp ảnh cưới",
+            "ca nhạc",
+            "video ca nhạc",
+            "thời trang"
+          ],
+          "synonyms_khong_dau": [
+            "anh cuoi",
+            "ca nhac",
+            "chup anh",
+            "chup anh cuoi",
+            "mv",
+            "quay mv",
+            "thoi trang",
+            "video ca nhac"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "tai_lieu",
+          "label_vi": "Phim tài liệu / quảng bá",
+          "synonyms": [
+            "phim tài liệu",
+            "phóng sự",
+            "giới thiệu di sản",
+            "quay du lịch",
+            "quảng bá du lịch",
+            "vlog"
+          ],
+          "synonyms_khong_dau": [
+            "gioi thieu di san",
+            "phim tai lieu",
+            "phong su",
+            "quang ba du lich",
+            "quay du lich",
+            "vlog"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        }
+      ]
+    },
+    {
+      "id": "phong_cach",
+      "label_vi": "Phong cách hình ảnh",
+      "weight": 20,
+      "profile_path": "cinematic_features.style_tags",
+      "keywords": [
+        {
+          "id": "co_kinh",
+          "label_vi": "Cổ kính",
+          "synonyms": [
+            "cổ kính",
+            "cổ xưa",
+            "xưa cũ",
+            "hoài cổ",
+            "truyền thống",
+            "vintage"
+          ],
+          "synonyms_khong_dau": [
+            "co kinh",
+            "co xua",
+            "hoai co",
+            "truyen thong",
+            "vintage",
+            "xua cu"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [
+            "cổ điển"
+          ]
+        },
+        {
+          "id": "cung_dinh",
+          "label_vi": "Cung đình",
+          "synonyms": [
+            "cung đình",
+            "hoàng gia",
+            "hoàng cung",
+            "cung điện",
+            "lộng lẫy",
+            "vương giả",
+            "uy nghi",
+            "triều nguyễn"
+          ],
+          "synonyms_khong_dau": [
+            "cung dien",
+            "cung dinh",
+            "hoang cung",
+            "hoang gia",
+            "long lay",
+            "trieu nguyen",
+            "uy nghi",
+            "vuong gia"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "tam_linh",
+          "label_vi": "Chùa chiền / tâm linh",
+          "synonyms": [
+            "chùa chiền",
+            "tâm linh",
+            "phật giáo",
+            "thiền viện"
+          ],
+          "synonyms_khong_dau": [
+            "chua chien",
+            "phat giao",
+            "tam linh",
+            "thien vien"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [
+            "chùa",
+            "thiền"
+          ]
+        },
+        {
+          "id": "reu_phong",
+          "label_vi": "Rêu phong",
+          "synonyms": [
+            "rêu phong",
+            "rêu phủ",
+            "tường rêu",
+            "cũ kỹ",
+            "loang lổ",
+            "phế tích",
+            "đổ nát",
+            "hoang phế"
+          ],
+          "synonyms_khong_dau": [
+            "cu ky",
+            "do nat",
+            "hoang phe",
+            "loang lo",
+            "phe tich",
+            "reu phong",
+            "reu phu",
+            "tuong reu"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "nha_vuon",
+          "label_vi": "Nhà vườn / nhà rường",
+          "synonyms": [
+            "nhà vườn",
+            "nhà rường",
+            "kiến trúc nhà rường",
+            "mộc mạc",
+            "làng quê"
+          ],
+          "synonyms_khong_dau": [
+            "kien truc nha ruong",
+            "lang que",
+            "moc mac",
+            "nha ruong",
+            "nha vuon"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "hoanh_trang",
+          "label_vi": "Hoành tráng",
+          "synonyms": [
+            "hoành tráng",
+            "bề thế",
+            "đồ sộ",
+            "quy mô lớn",
+            "rộng lớn",
+            "nguy nga"
+          ],
+          "synonyms_khong_dau": [
+            "be the",
+            "do so",
+            "hoanh trang",
+            "nguy nga",
+            "quy mo lon",
+            "rong lon"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        }
+      ]
+    },
+    {
+      "id": "canh_quan",
+      "label_vi": "Cảnh quan không gian",
+      "weight": 15,
+      "profile_path": "spatial_features.landscape_tags",
+      "keywords": [
+        {
+          "id": "cay_xanh",
+          "label_vi": "Cây xanh",
+          "synonyms": [
+            "cây xanh",
+            "cây cối",
+            "thiên nhiên",
+            "xanh mát",
+            "nhiều cây",
+            "bóng cây",
+            "mảng xanh",
+            "không gian xanh"
+          ],
+          "synonyms_khong_dau": [
+            "bong cay",
+            "cay coi",
+            "cay xanh",
+            "khong gian xanh",
+            "mang xanh",
+            "nhieu cay",
+            "thien nhien",
+            "xanh mat"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "cay_co_thu",
+          "label_vi": "Cây cổ thụ",
+          "synonyms": [
+            "cổ thụ",
+            "cây cổ thụ",
+            "cây lâu năm",
+            "cây già",
+            "cây đại thụ"
+          ],
+          "synonyms_khong_dau": [
+            "cay co thu",
+            "cay dai thu",
+            "cay gia",
+            "cay lau nam",
+            "co thu"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "mat_nuoc",
+          "label_vi": "Mặt nước",
+          "synonyms": [
+            "mặt nước",
+            "mặt hồ",
+            "hồ nước",
+            "ao nước",
+            "ven sông",
+            "ven hồ",
+            "suối",
+            "hồ sen",
+            "đầm sen",
+            "dòng sông",
+            "bờ hồ"
+          ],
+          "synonyms_khong_dau": [
+            "ao nuoc",
+            "bo ho",
+            "dam sen",
+            "dong song",
+            "ho nuoc",
+            "ho sen",
+            "mat ho",
+            "mat nuoc",
+            "suoi",
+            "ven ho",
+            "ven song"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [
+            "hồ",
+            "sông"
+          ]
+        },
+        {
+          "id": "doi_nui",
+          "label_vi": "Đồi núi / rừng thông",
+          "synonyms": [
+            "núi",
+            "núi non",
+            "rừng thông",
+            "đồi thông",
+            "đồi núi",
+            "rừng cây",
+            "cảnh rừng",
+            "triền đồi",
+            "thung lũng"
+          ],
+          "synonyms_khong_dau": [
+            "canh rung",
+            "doi nui",
+            "doi thong",
+            "nui",
+            "nui non",
+            "rung cay",
+            "rung thong",
+            "thung lung",
+            "trien doi"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [
+            "đồi",
+            "rừng"
+          ]
+        },
+        {
+          "id": "san_vuon",
+          "label_vi": "Sân vườn",
+          "synonyms": [
+            "sân vườn",
+            "vườn hoa",
+            "khoảng sân",
+            "vườn",
+            "hoa cỏ",
+            "vườn cảnh"
+          ],
+          "synonyms_khong_dau": [
+            "hoa co",
+            "khoang san",
+            "san vuon",
+            "vuon",
+            "vuon canh",
+            "vuon hoa"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "san_rong",
+          "label_vi": "Sân rộng / quảng trường",
+          "synonyms": [
+            "sân rộng",
+            "quảng trường",
+            "khoảng đất rộng",
+            "sân lớn",
+            "sân chầu"
+          ],
+          "synonyms_khong_dau": [
+            "khoang dat rong",
+            "quang truong",
+            "san chau",
+            "san lon",
+            "san rong"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "trong_nha",
+          "label_vi": "Không gian trong nhà",
+          "synonyms": [
+            "trong nhà",
+            "nội thất",
+            "trong điện",
+            "trong cung",
+            "không gian kín"
+          ],
+          "synonyms_khong_dau": [
+            "khong gian kin",
+            "noi that",
+            "trong cung",
+            "trong dien",
+            "trong nha"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "ngoai_troi",
+          "label_vi": "Ngoài trời",
+          "synonyms": [
+            "ngoài trời",
+            "không gian mở",
+            "thoáng đãng",
+            "ngoài sân"
+          ],
+          "synonyms_khong_dau": [
+            "khong gian mo",
+            "ngoai san",
+            "ngoai troi",
+            "thoang dang"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "hanh_lang_cong",
+          "label_vi": "Hành lang / cổng",
+          "synonyms": [
+            "hành lang",
+            "mái hiên",
+            "cổng thành",
+            "cổng vòm",
+            "cổng tam quan",
+            "cổng vào"
+          ],
+          "synonyms_khong_dau": [
+            "cong tam quan",
+            "cong thanh",
+            "cong vao",
+            "cong vom",
+            "hanh lang",
+            "mai hien"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [
+            "cổng",
+            "hiên"
+          ]
+        },
+        {
+          "id": "cau_loi_di",
+          "label_vi": "Cầu / lối đi",
+          "synonyms": [
+            "cây cầu",
+            "cầu đá",
+            "cầu gỗ",
+            "lối đi",
+            "đường mòn",
+            "đường lát gạch",
+            "con đường",
+            "đường đi bộ"
+          ],
+          "synonyms_khong_dau": [
+            "cau da",
+            "cau go",
+            "cay cau",
+            "con duong",
+            "duong di bo",
+            "duong lat gach",
+            "duong mon",
+            "loi di"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [
+            "cầu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khong_khi",
+      "label_vi": "Không khí",
+      "weight": 10,
+      "profile_path": "cinematic_features.mood_tags",
+      "keywords": [
+        {
+          "id": "yen_tinh",
+          "label_vi": "Yên tĩnh",
+          "synonyms": [
+            "yên tĩnh",
+            "tĩnh lặng",
+            "yên bình",
+            "thanh bình",
+            "êm đềm",
+            "lặng lẽ",
+            "thanh vắng",
+            "bình yên",
+            "yên ắng"
+          ],
+          "synonyms_khong_dau": [
+            "binh yen",
+            "em dem",
+            "lang le",
+            "thanh binh",
+            "thanh vang",
+            "tinh lang",
+            "yen ang",
+            "yen binh",
+            "yen tinh"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "tram_mac",
+          "label_vi": "Trầm mặc",
+          "synonyms": [
+            "trầm mặc",
+            "trầm lắng",
+            "trầm buồn",
+            "buồn man mác",
+            "hoài niệm",
+            "man mác",
+            "u buồn"
+          ],
+          "synonyms_khong_dau": [
+            "buon man mac",
+            "hoai niem",
+            "man mac",
+            "tram buon",
+            "tram lang",
+            "tram mac",
+            "u buon"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "tho_mong",
+          "label_vi": "Thơ mộng",
+          "synonyms": [
+            "thơ mộng",
+            "mộng mơ",
+            "lãng đãng",
+            "nên thơ",
+            "thi vị",
+            "hữu tình"
+          ],
+          "synonyms_khong_dau": [
+            "huu tinh",
+            "lang dang",
+            "mong mo",
+            "nen tho",
+            "thi vi",
+            "tho mong"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "lang_man",
+          "label_vi": "Lãng mạn",
+          "synonyms": [
+            "lãng mạn",
+            "tình tứ",
+            "ngọt ngào",
+            "romantic"
+          ],
+          "synonyms_khong_dau": [
+            "lang man",
+            "ngot ngao",
+            "romantic",
+            "tinh tu"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "huyen_bi",
+          "label_vi": "Huyền bí",
+          "synonyms": [
+            "huyền bí",
+            "bí ẩn",
+            "u tịch",
+            "âm u",
+            "ma mị",
+            "kỳ bí",
+            "rùng rợn",
+            "u linh"
+          ],
+          "synonyms_khong_dau": [
+            "am u",
+            "bi an",
+            "huyen bi",
+            "ky bi",
+            "ma mi",
+            "rung ron",
+            "u linh",
+            "u tich"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "trang_nghiem",
+          "label_vi": "Trang nghiêm",
+          "synonyms": [
+            "trang nghiêm",
+            "linh thiêng",
+            "tôn nghiêm",
+            "nghiêm trang",
+            "thiêng liêng",
+            "uy nghiêm"
+          ],
+          "synonyms_khong_dau": [
+            "linh thieng",
+            "nghiem trang",
+            "thieng lieng",
+            "ton nghiem",
+            "trang nghiem",
+            "uy nghiem"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "co_lieu",
+          "label_vi": "Cô liêu",
+          "synonyms": [
+            "cô liêu",
+            "cô đơn",
+            "cô quạnh",
+            "hiu quạnh",
+            "hoang vắng",
+            "lẻ loi"
+          ],
+          "synonyms_khong_dau": [
+            "co don",
+            "co lieu",
+            "co quanh",
+            "hiu quanh",
+            "hoang vang",
+            "le loi"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "dan_da",
+          "label_vi": "Dân dã, gần gũi",
+          "synonyms": [
+            "dân dã",
+            "ấm áp",
+            "thân thuộc",
+            "gần gũi",
+            "bình dị",
+            "giản dị"
+          ],
+          "synonyms_khong_dau": [
+            "am ap",
+            "binh di",
+            "dan da",
+            "gan gui",
+            "gian di",
+            "than thuoc"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        }
+      ]
+    },
+    {
+      "id": "thoi_gian",
+      "label_vi": "Thời gian đẹp",
+      "weight": 10,
+      "profile_path": "cinematic_features.best_times",
+      "keywords": [
+        {
+          "id": "binh_minh",
+          "label_vi": "Bình minh",
+          "synonyms": [
+            "bình minh",
+            "sáng sớm",
+            "rạng đông",
+            "tinh mơ",
+            "mặt trời mọc",
+            "tờ mờ sáng"
+          ],
+          "synonyms_khong_dau": [
+            "binh minh",
+            "mat troi moc",
+            "rang dong",
+            "sang som",
+            "tinh mo",
+            "to mo sang"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "buoi_sang",
+          "label_vi": "Buổi sáng",
+          "synonyms": [
+            "buổi sáng",
+            "ban mai",
+            "sáng ngày",
+            "nắng sớm"
+          ],
+          "synonyms_khong_dau": [
+            "ban mai",
+            "buoi sang",
+            "nang som",
+            "sang ngay"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [
+            "sáng"
+          ]
+        },
+        {
+          "id": "buoi_trua",
+          "label_vi": "Buổi trưa",
+          "synonyms": [
+            "buổi trưa",
+            "giữa trưa",
+            "trưa nắng",
+            "ban trưa",
+            "trưa"
+          ],
+          "synonyms_khong_dau": [
+            "ban trua",
+            "buoi trua",
+            "giua trua",
+            "trua",
+            "trua nang"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "buoi_chieu",
+          "label_vi": "Buổi chiều",
+          "synonyms": [
+            "buổi chiều",
+            "xế chiều",
+            "chiều chiều",
+            "ban chiều",
+            "nắng chiều"
+          ],
+          "synonyms_khong_dau": [
+            "ban chieu",
+            "buoi chieu",
+            "chieu chieu",
+            "nang chieu",
+            "xe chieu"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [
+            "chiều"
+          ]
+        },
+        {
+          "id": "hoang_hon",
+          "label_vi": "Hoàng hôn",
+          "synonyms": [
+            "hoàng hôn",
+            "chiều tà",
+            "chiều muộn",
+            "mặt trời lặn",
+            "chiều tàn",
+            "golden hour",
+            "giờ vàng"
+          ],
+          "synonyms_khong_dau": [
+            "chieu muon",
+            "chieu ta",
+            "chieu tan",
+            "gio vang",
+            "golden hour",
+            "hoang hon",
+            "mat troi lan"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "ban_dem",
+          "label_vi": "Ban đêm",
+          "synonyms": [
+            "ban đêm",
+            "đêm khuya",
+            "buổi tối",
+            "trời tối",
+            "đêm tối",
+            "về đêm"
+          ],
+          "synonyms_khong_dau": [
+            "ban dem",
+            "buoi toi",
+            "dem khuya",
+            "dem toi",
+            "troi toi",
+            "ve dem"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [
+            "tối",
+            "đêm"
+          ]
+        },
+        {
+          "id": "suong_mu",
+          "label_vi": "Sương mù",
+          "synonyms": [
+            "sương mù",
+            "sương sớm",
+            "mờ sương",
+            "sương giăng",
+            "trời sương"
+          ],
+          "synonyms_khong_dau": [
+            "mo suong",
+            "suong giang",
+            "suong mu",
+            "suong som",
+            "troi suong"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [
+            "sương"
+          ]
+        },
+        {
+          "id": "troi_mua",
+          "label_vi": "Trời mưa",
+          "synonyms": [
+            "trời mưa",
+            "ngày mưa",
+            "mưa phùn",
+            "mưa rơi",
+            "dưới mưa"
+          ],
+          "synonyms_khong_dau": [
+            "duoi mua",
+            "mua phun",
+            "mua roi",
+            "ngay mua",
+            "troi mua"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [
+            "mưa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nhan_vat_quy_mo",
+      "label_vi": "Nhân vật & quy mô",
+      "weight": 10,
+      "profile_path": "cinematic_features.cast_scale",
+      "keywords": [
+        {
+          "id": "mot_nhan_vat",
+          "label_vi": "Một nhân vật",
+          "synonyms": [
+            "một nhân vật",
+            "một người",
+            "một mình",
+            "nhân vật đơn",
+            "cảnh solo",
+            "solo",
+            "1 người",
+            "1 nhân vật"
+          ],
+          "synonyms_khong_dau": [
+            "1 nguoi",
+            "1 nhan vat",
+            "canh solo",
+            "mot minh",
+            "mot nguoi",
+            "mot nhan vat",
+            "nhan vat don",
+            "solo"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "hai_nhan_vat",
+          "label_vi": "Hai nhân vật",
+          "synonyms": [
+            "hai nhân vật",
+            "hai người",
+            "cặp đôi",
+            "đôi nam nữ",
+            "2 người",
+            "2 nhân vật",
+            "hai diễn viên",
+            "hai bạn"
+          ],
+          "synonyms_khong_dau": [
+            "2 nguoi",
+            "2 nhan vat",
+            "cap doi",
+            "doi nam nu",
+            "hai ban",
+            "hai dien vien",
+            "hai nguoi",
+            "hai nhan vat"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "nhom_nho",
+          "label_vi": "Nhóm nhỏ (3–5 người)",
+          "synonyms": [
+            "nhóm nhỏ",
+            "vài người",
+            "ba bốn người",
+            "gia đình",
+            "nhóm bạn",
+            "3 người",
+            "4 người",
+            "5 người",
+            "ba người",
+            "bốn người",
+            "năm người"
+          ],
+          "synonyms_khong_dau": [
+            "3 nguoi",
+            "4 nguoi",
+            "5 nguoi",
+            "ba bon nguoi",
+            "ba nguoi",
+            "bon nguoi",
+            "gia dinh",
+            "nam nguoi",
+            "nhom ban",
+            "nhom nho",
+            "vai nguoi"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "dam_dong",
+          "label_vi": "Đám đông",
+          "synonyms": [
+            "đám đông",
+            "đông người",
+            "nhiều người",
+            "quần chúng",
+            "diễn viên quần chúng",
+            "cảnh đông",
+            "nhiều diễn viên",
+            "đại cảnh"
+          ],
+          "synonyms_khong_dau": [
+            "canh dong",
+            "dai canh",
+            "dam dong",
+            "dien vien quan chung",
+            "dong nguoi",
+            "nhieu dien vien",
+            "nhieu nguoi",
+            "quan chung"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "doan_nho",
+          "label_vi": "Đoàn nhỏ, gọn nhẹ",
+          "synonyms": [
+            "đoàn nhỏ",
+            "ê-kíp nhỏ",
+            "ekip nhỏ",
+            "gọn nhẹ",
+            "quay nhanh",
+            "đoàn gọn"
+          ],
+          "synonyms_khong_dau": [
+            "doan gon",
+            "doan nho",
+            "e-kip nho",
+            "ekip nho",
+            "gon nhe",
+            "quay nhanh"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        },
+        {
+          "id": "doan_lon",
+          "label_vi": "Đoàn lớn",
+          "synonyms": [
+            "đoàn lớn",
+            "đoàn phim lớn",
+            "ê-kíp lớn",
+            "ekip lớn",
+            "ekip đông",
+            "nhiều thiết bị",
+            "nhiều máy quay"
+          ],
+          "synonyms_khong_dau": [
+            "doan lon",
+            "doan phim lon",
+            "e-kip lon",
+            "ekip dong",
+            "ekip lon",
+            "nhieu may quay",
+            "nhieu thiet bi"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": []
+        }
+      ]
+    },
+    {
+      "id": "dieu_kien_sx",
+      "label_vi": "Điều kiện sản xuất",
+      "weight": 10,
+      "profile_path": "production_conditions",
+      "keywords": [
+        {
+          "id": "it_khach",
+          "label_vi": "Ít khách",
+          "synonyms": [
+            "ít khách",
+            "vắng khách",
+            "ít du khách",
+            "vắng người",
+            "không đông",
+            "vắng vẻ",
+            "ít người qua lại",
+            "ít người"
+          ],
+          "synonyms_khong_dau": [
+            "it du khach",
+            "it khach",
+            "it nguoi",
+            "it nguoi qua lai",
+            "khong dong",
+            "vang khach",
+            "vang nguoi",
+            "vang ve"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [],
+          "rule": {
+            "field": "visitor_density",
+            "full": [
+              "low"
+            ],
+            "partial": {
+              "medium": 0.5
+            }
+          }
+        },
+        {
+          "id": "de_tiep_can",
+          "label_vi": "Dễ tiếp cận",
+          "synonyms": [
+            "dễ tiếp cận",
+            "dễ đi",
+            "xe vào được",
+            "xe tải vào được",
+            "đường thuận tiện",
+            "dễ di chuyển",
+            "gần đường lớn",
+            "dễ tới",
+            "dễ đến"
+          ],
+          "synonyms_khong_dau": [
+            "de den",
+            "de di",
+            "de di chuyen",
+            "de tiep can",
+            "de toi",
+            "duong thuan tien",
+            "gan duong lon",
+            "xe tai vao duoc",
+            "xe vao duoc"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [],
+          "rule": {
+            "field": "access_level",
+            "full": [
+              "easy"
+            ],
+            "partial": {
+              "medium": 0.5
+            }
+          }
+        },
+        {
+          "id": "it_on",
+          "label_vi": "Ít ồn (thu âm tốt)",
+          "synonyms": [
+            "ít ồn",
+            "không ồn",
+            "ít tiếng ồn",
+            "thu âm tốt",
+            "thu tiếng tốt",
+            "không tiếng ồn"
+          ],
+          "synonyms_khong_dau": [
+            "it on",
+            "it tieng on",
+            "khong on",
+            "khong tieng on",
+            "thu am tot",
+            "thu tieng tot"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [],
+          "rule": {
+            "field": "noise_level",
+            "full": [
+              "low"
+            ],
+            "partial": {
+              "medium": 0.5
+            }
+          }
+        },
+        {
+          "id": "co_bai_do_xe",
+          "label_vi": "Có bãi đỗ xe",
+          "synonyms": [
+            "bãi đậu xe",
+            "chỗ đậu xe",
+            "bãi xe",
+            "chỗ để xe",
+            "bãi đỗ xe",
+            "chỗ đỗ xe"
+          ],
+          "synonyms_khong_dau": [
+            "bai dau xe",
+            "bai do xe",
+            "bai xe",
+            "cho dau xe",
+            "cho de xe",
+            "cho do xe"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [],
+          "rule": {
+            "field": "parking",
+            "full": [
+              true
+            ],
+            "partial": {}
+          }
+        },
+        {
+          "id": "co_dien",
+          "label_vi": "Có nguồn điện",
+          "synonyms": [
+            "có điện",
+            "nguồn điện",
+            "ổ điện",
+            "máy phát điện",
+            "cắm điện"
+          ],
+          "synonyms_khong_dau": [
+            "cam dien",
+            "co dien",
+            "may phat dien",
+            "nguon dien",
+            "o dien"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [],
+          "rule": {
+            "field": "power",
+            "full": [
+              true
+            ],
+            "partial": {}
+          }
+        },
+        {
+          "id": "flycam",
+          "label_vi": "Cho phép flycam",
+          "synonyms": [
+            "flycam",
+            "drone",
+            "bay flycam",
+            "quay flycam",
+            "quay từ trên cao",
+            "máy bay không người lái"
+          ],
+          "synonyms_khong_dau": [
+            "bay flycam",
+            "drone",
+            "flycam",
+            "may bay khong nguoi lai",
+            "quay flycam",
+            "quay tu tren cao"
+          ],
+          "synonyms_chi_nhan_khi_co_dau": [],
+          "rule": {
+            "field": "drone_policy",
+            "full": [
+              "allowed"
+            ],
+            "partial": {
+              "permit_required": 0.5
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "per_group_method": "A",
+    "per_group_method_note": "A = tỉ lệ từ khóa khớp (đội chọn 17/12/2026). B (theo level) chỉ để tham khảo.",
+    "unknown_keyword_score": 0.5,
+    "min_completeness_to_score": 0.3,
+    "completeness_warn_below": 0.7,
+    "min_mentioned_weight": 40,
+    "min_score_to_recommend": 40,
+    "rounding": "half_up",
+    "labels": {
+      "match": "Khớp",
+      "no_match": "Chưa khớp",
+      "no_data": "Chưa có dữ liệu"
+    },
+    "reference_only_level_score_option_B": {
+      "1": 0.7,
+      "2": 1.0
+    },
+    "profile_completeness": {
+      "note": "Độ đầy đủ của HỒ SƠ (không phụ thuộc câu hỏi) = như câu hỏi nhắc cả 7 nhóm. 5 nhóm tag: có dữ liệu = 1. Nhóm dieu_kien_sx: tỉ lệ 3 trường cốt lõi đã có dữ liệu.",
+      "production_core_fields": [
+        "access_level",
+        "visitor_density",
+        "noise_level"
+      ]
+    },
+    "field_survey": {
+      "note": "Mốc phân loại số đo thực địa (đội duyệt 17/12/2026, sẽ chỉnh sau khi đo thật). Phân loại theo CA TỆ NHẤT, mỗi địa điểm ít nhất 2 ca.",
+      "noise_db_avg": {
+        "low_below": 50,
+        "high_above": 65,
+        "unit": "dB (số Avg trên app, trung bình 3 lần đo 60 giây)"
+      },
+      "visitors_per_15min": {
+        "low_max": 10,
+        "high_above": 40
+      },
+      "min_sessions": 2,
+      "near_threshold_db": 2,
+      "required_field_verified_when_published": [
+        "access_level",
+        "visitor_density",
+        "noise_level"
+      ]
+    }
+  }
+}

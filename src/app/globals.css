@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* ===== Bảng màu Tím Huế (nguồn: Thiet_ke.md, mục 3) ===== */
+:root {
+  --hue-tim: #4B2E83;       /* màu chính: tiêu đề, nút chính */
+  --hue-vang: #F5B942;      /* nhấn: % phù hợp, thứ hạng 1-2-3 */
+  --hue-tim-nhat: #EDE7F6;  /* nền thẻ tiêu chí */
+  --hue-trang-nga: #FAF8F3; /* nền trang */
+  --hue-chu: #1F1A2E;       /* chữ nội dung */
+  --hue-khop: #2E7D32;      /* nhãn "Khớp" */
+  --hue-chua-khop: #C62828; /* nhãn "Chưa khớp" */
+  --hue-chua-co: #6B6B78;   /* nhãn "Chưa có dữ liệu" (xám, đội tự chọn) */
+  /* Hai màu bổ sung cho khung cảnh báo "Dữ liệu chưa đầy đủ" (Thiet_ke.md ghi "khung cam") */
+  --hue-cam: #B45309;
+  --hue-cam-nhat: #FFF4E5;
+}
+
+/* Cho Tailwind biết để dùng được: bg-hue-tim, text-hue-chu, border-hue-vang... */
+@theme inline {
+  --color-hue-tim: var(--hue-tim);
+  --color-hue-vang: var(--hue-vang);
+  --color-hue-tim-nhat: var(--hue-tim-nhat);
+  --color-hue-trang-nga: var(--hue-trang-nga);
+  --color-hue-chu: var(--hue-chu);
+  --color-hue-khop: var(--hue-khop);
+  --color-hue-chua-khop: var(--hue-chua-khop);
+  --color-hue-chua-co: var(--hue-chua-co);
+  --color-hue-cam: var(--hue-cam);
+  --color-hue-cam-nhat: var(--hue-cam-nhat);
+}
+
+html { -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--hue-trang-nga);
+  color: var(--hue-chu);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.5;
+}
+button, textarea { font: inherit; }
+:focus-visible { outline: 3px solid var(--hue-vang); outline-offset: 2px; }

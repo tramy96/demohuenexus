@@ -1,0 +1,1315 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Hồ sơ 1 địa điểm - Huế Film Location Bank",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "record",
+    "basic_info",
+    "heritage_value",
+    "spatial_features",
+    "cinematic_features",
+    "production_conditions",
+    "media_sources"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "2.2"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "record": {
+      "type": "object",
+      "required": [
+        "is_published",
+        "created_at",
+        "data_origin"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "data_origin": {
+          "enum": [
+            "real",
+            "illustrative"
+          ]
+        },
+        "is_published": {
+          "type": "boolean"
+        },
+        "created_by": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "reviewed_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewed_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "basic_info": {
+      "type": "object",
+      "required": [
+        "name_vi",
+        "name_alt",
+        "category",
+        "address",
+        "coordinates"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name_vi": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Tên địa điểm (tiếng Việt)",
+          "x-required-for-publish": true
+        },
+        "name_alt": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Tên khác / tên chữ Hán / tên tiếng Anh",
+          "x-required-for-publish": false
+        },
+        "category": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "enum": [
+                        "lang_tam",
+                        "cung_dien",
+                        "chua",
+                        "nha_vuon",
+                        "cong_thanh",
+                        "ho_cong_vien",
+                        "khac"
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Phân loại",
+          "x-required-for-publish": true
+        },
+        "address": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Địa chỉ",
+          "x-required-for-publish": true
+        },
+        "coordinates": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "object",
+                      "required": [
+                        "lat",
+                        "lng"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "lat": {
+                          "type": "number",
+                          "minimum": 15.5,
+                          "maximum": 17.5
+                        },
+                        "lng": {
+                          "type": "number",
+                          "minimum": 106.5,
+                          "maximum": 108.5
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Tọa độ GPS {lat, lng}",
+          "x-required-for-publish": true
+        }
+      }
+    },
+    "heritage_value": {
+      "type": "object",
+      "required": [
+        "heritage_rank",
+        "unesco_ref",
+        "period_built",
+        "historical_context"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "heritage_rank": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "enum": [
+                        "unesco_world_heritage",
+                        "national_special",
+                        "national",
+                        "provincial",
+                        "none"
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Xếp hạng di tích",
+          "x-required-for-publish": true
+        },
+        "unesco_ref": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Mã UNESCO (nếu có)",
+          "x-required-for-publish": false
+        },
+        "period_built": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Thời gian xây dựng",
+          "x-required-for-publish": false
+        },
+        "historical_context": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Bối cảnh lịch sử – văn hóa (tóm tắt, tự viết lại)",
+          "x-required-for-publish": false
+        }
+      }
+    },
+    "spatial_features": {
+      "type": "object",
+      "required": [
+        "setting",
+        "landscape_tags",
+        "architecture_notes",
+        "area_ha"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "setting": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "array",
+                      "minItems": 1,
+                      "uniqueItems": true,
+                      "items": {
+                        "enum": [
+                          "indoor",
+                          "outdoor"
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Trong nhà / ngoài trời",
+          "x-required-for-publish": true
+        },
+        "landscape_tags": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "tag"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "tag": {
+                            "enum": [
+                              "cay_xanh",
+                              "cay_co_thu",
+                              "mat_nuoc",
+                              "doi_nui",
+                              "san_vuon",
+                              "san_rong",
+                              "trong_nha",
+                              "ngoai_troi",
+                              "hanh_lang_cong",
+                              "cau_loi_di"
+                            ]
+                          },
+                          "level": {
+                            "enum": [
+                              1,
+                              2
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Cảnh quan: cây xanh, mặt nước, sân vườn... (nhóm Cảnh quan)",
+          "x-required-for-publish": true
+        },
+        "architecture_notes": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Mô tả kiến trúc",
+          "x-required-for-publish": false
+        },
+        "area_ha": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Diện tích (ha)",
+          "x-required-for-publish": false
+        }
+      }
+    },
+    "cinematic_features": {
+      "type": "object",
+      "required": [
+        "scene_types",
+        "style_tags",
+        "mood_tags",
+        "best_times",
+        "cast_scale"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "scene_types": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "tag"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "tag": {
+                            "enum": [
+                              "doi_thoai",
+                              "doc_thoai",
+                              "tinh_cam",
+                              "co_trang",
+                              "nghi_le",
+                              "hanh_dong",
+                              "mv_anh",
+                              "tai_lieu"
+                            ]
+                          },
+                          "level": {
+                            "enum": [
+                              1,
+                              2
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Loại cảnh quay phù hợp (nhóm Loại cảnh)",
+          "x-required-for-publish": true
+        },
+        "style_tags": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "tag"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "tag": {
+                            "enum": [
+                              "co_kinh",
+                              "cung_dinh",
+                              "tam_linh",
+                              "reu_phong",
+                              "nha_vuon",
+                              "hoanh_trang"
+                            ]
+                          },
+                          "level": {
+                            "enum": [
+                              1,
+                              2
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Phong cách hình ảnh (nhóm Phong cách)",
+          "x-required-for-publish": true
+        },
+        "mood_tags": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "tag"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "tag": {
+                            "enum": [
+                              "yen_tinh",
+                              "tram_mac",
+                              "tho_mong",
+                              "lang_man",
+                              "huyen_bi",
+                              "trang_nghiem",
+                              "co_lieu",
+                              "dan_da"
+                            ]
+                          },
+                          "level": {
+                            "enum": [
+                              1,
+                              2
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Không khí (nhóm Không khí)",
+          "x-required-for-publish": true
+        },
+        "best_times": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "tag"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "tag": {
+                            "enum": [
+                              "binh_minh",
+                              "buoi_sang",
+                              "buoi_trua",
+                              "buoi_chieu",
+                              "hoang_hon",
+                              "ban_dem",
+                              "suong_mu",
+                              "troi_mua"
+                            ]
+                          },
+                          "level": {
+                            "enum": [
+                              1,
+                              2
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Thời gian quay đẹp (nhóm Thời gian)",
+          "x-required-for-publish": true
+        },
+        "cast_scale": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "tag"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "tag": {
+                            "enum": [
+                              "mot_nhan_vat",
+                              "hai_nhan_vat",
+                              "nhom_nho",
+                              "dam_dong",
+                              "doan_nho",
+                              "doan_lon"
+                            ]
+                          },
+                          "level": {
+                            "enum": [
+                              1,
+                              2
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Nhân vật / quy mô đoàn phù hợp (nhóm Nhân vật & quy mô)",
+          "x-required-for-publish": true
+        }
+      }
+    },
+    "production_conditions": {
+      "type": "object",
+      "required": [
+        "access_level",
+        "visitor_density",
+        "noise_level",
+        "managing_unit",
+        "parking",
+        "power",
+        "drone_policy",
+        "filming_notes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "access_level": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "enum": [
+                        "easy",
+                        "medium",
+                        "hard"
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Mức độ tiếp cận",
+          "x-required-for-publish": true
+        },
+        "visitor_density": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "enum": [
+                        "low",
+                        "medium",
+                        "high"
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Mật độ du khách",
+          "x-required-for-publish": true
+        },
+        "noise_level": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "enum": [
+                        "low",
+                        "medium",
+                        "high"
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Độ ồn",
+          "x-required-for-publish": true
+        },
+        "managing_unit": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Đơn vị quản lý",
+          "x-required-for-publish": true
+        },
+        "parking": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "boolean"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Có bãi đỗ xe",
+          "x-required-for-publish": false
+        },
+        "power": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "boolean"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Có nguồn điện",
+          "x-required-for-publish": false
+        },
+        "drone_policy": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "enum": [
+                        "allowed",
+                        "permit_required",
+                        "not_allowed"
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Quy định flycam",
+          "x-required-for-publish": false
+        },
+        "filming_notes": {
+          "allOf": [
+            {
+              "$ref": "#/definitions/Field"
+            },
+            {
+              "properties": {
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "description": "Lưu ý đặc biệt khi tác nghiệp",
+          "x-required-for-publish": false
+        }
+      }
+    },
+    "media_sources": {
+      "type": "object",
+      "required": [
+        "photos",
+        "sources",
+        "updated_at"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "photos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Photo"
+          },
+          "x-required-for-publish": "minItems 1"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Source"
+          },
+          "x-required-for-publish": "minItems 1"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date",
+          "x-required-for-publish": true
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "$comment": "Bản 2.2: hồ sơ xuất bản chính thức (chế độ published_only) phải có 3 ô đo được ở field_verified. Bản nháp không bị ép.",
+      "if": {
+        "properties": {
+          "record": {
+            "required": [
+              "is_published"
+            ],
+            "properties": {
+              "is_published": {
+                "const": true
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "production_conditions": {
+            "properties": {
+              "access_level": {
+                "properties": {
+                  "status": {
+                    "const": "field_verified"
+                  }
+                }
+              },
+              "visitor_density": {
+                "properties": {
+                  "status": {
+                    "const": "field_verified"
+                  }
+                }
+              },
+              "noise_level": {
+                "properties": {
+                  "status": {
+                    "const": "field_verified"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record": {
+            "properties": {
+              "data_origin": {
+                "const": "illustrative"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "id": {
+            "pattern": "^demo-"
+          },
+          "record": {
+            "properties": {
+              "is_published": {
+                "const": false
+              }
+            }
+          },
+          "basic_info": {
+            "properties": {
+              "name_vi": {
+                "properties": {
+                  "value": {
+                    "type": "string",
+                    "pattern": "^\\[MINH HỌA\\]"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "id": {
+            "not": {
+              "pattern": "^demo-"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "definitions": {
+    "Field": {
+      "type": "object",
+      "required": [
+        "value",
+        "source_ids",
+        "status"
+      ],
+      "properties": {
+        "value": {},
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "status": {
+          "enum": [
+            "no_data",
+            "team_assessed",
+            "from_document",
+            "cross_checked",
+            "field_verified"
+          ]
+        },
+        "note": {
+          "type": "string"
+        },
+        "conflict_source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "assessed_by": {
+          "type": "string"
+        },
+        "assessed_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "verified_by": {
+          "type": "string"
+        },
+        "verified_at": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "no_data"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              },
+              "source_ids": {
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "not": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "from_document",
+                  "cross_checked",
+                  "field_verified"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "source_ids": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "cross_checked"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "source_ids": {
+                "minItems": 2
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "team_assessed"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "assessed_by",
+              "assessed_at"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "field_verified"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "verified_by",
+              "verified_at"
+            ]
+          }
+        }
+      ]
+    },
+    "Source": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "publisher",
+        "type",
+        "reliability",
+        "accessed_at"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "publisher": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "official_international",
+            "official_vn",
+            "news",
+            "travel_site",
+            "encyclopedia",
+            "field_survey",
+            "interview",
+            "illustrative"
+          ]
+        },
+        "reliability": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        },
+        "accessed_at": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Photo": {
+      "type": "object",
+      "required": [
+        "id",
+        "file",
+        "credit",
+        "taken_by_team",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "file": {
+          "type": "string"
+        },
+        "credit": {
+          "type": "string"
+        },
+        "taken_by_team": {
+          "type": "boolean"
+        },
+        "taken_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "status": {
+          "enum": [
+            "field_verified",
+            "from_document"
+          ]
+        }
+      }
+    }
+  }
+}

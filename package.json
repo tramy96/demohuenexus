@@ -1,0 +1,29 @@
+{
+  "name": "hue-film-location-bank",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "build:data": "node scripts/sheet-to-json.mjs data/locations.xlsx data/locations.json",
+    "check:data": "node scripts/check-data.mjs data/locations.json",
+    "test": "node tests/run-tests.mjs"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.2",
+    "tailwindcss": "4.3.3",
+    "xlsx": "^0.18.5"
+  }
+}

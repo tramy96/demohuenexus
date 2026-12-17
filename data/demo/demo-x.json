@@ -1,0 +1,262 @@
+{
+  "schema_version": "2.2",
+  "id": "demo-x",
+  "record": {
+    "data_origin": "illustrative",
+    "is_published": false,
+    "created_by": "HUE NEXUS (dữ liệu minh họa để thử thuật toán)",
+    "created_at": "2026-12-17",
+    "reviewed_by": null,
+    "reviewed_at": null
+  },
+  "basic_info": {
+    "name_vi": {
+      "value": "[MINH HỌA] Địa điểm X (không có thật)",
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "name_alt": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    },
+    "category": {
+      "value": "khac",
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "address": {
+      "value": "Không có thật",
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "coordinates": {
+      "value": {
+        "lat": 16.45,
+        "lng": 107.55
+      },
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật. Tọa độ giả."
+    }
+  },
+  "heritage_value": {
+    "heritage_rank": {
+      "value": "none",
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "unesco_ref": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    },
+    "period_built": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    },
+    "historical_context": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    }
+  },
+  "spatial_features": {
+    "setting": {
+      "value": [
+        "outdoor"
+      ],
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "landscape_tags": {
+      "value": [
+        {
+          "tag": "mat_nuoc",
+          "level": 1
+        },
+        {
+          "tag": "cay_xanh",
+          "level": 2
+        }
+      ],
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "architecture_notes": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    },
+    "area_ha": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    }
+  },
+  "cinematic_features": {
+    "scene_types": {
+      "value": [
+        {
+          "tag": "doi_thoai",
+          "level": 2
+        }
+      ],
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "style_tags": {
+      "value": [
+        {
+          "tag": "co_kinh",
+          "level": 2
+        }
+      ],
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "mood_tags": {
+      "value": [
+        {
+          "tag": "yen_tinh",
+          "level": 1
+        }
+      ],
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "best_times": {
+      "value": [
+        {
+          "tag": "buoi_chieu",
+          "level": 1
+        }
+      ],
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "cast_scale": {
+      "value": [
+        {
+          "tag": "hai_nhan_vat",
+          "level": 1
+        }
+      ],
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    }
+  },
+  "production_conditions": {
+    "access_level": {
+      "value": "easy",
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "visitor_density": {
+      "value": "medium",
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "noise_level": {
+      "value": "low",
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "managing_unit": {
+      "value": "Không có thật",
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "parking": {
+      "value": true,
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "power": {
+      "value": false,
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "drone_policy": {
+      "value": "not_allowed",
+      "source_ids": [
+        "d1"
+      ],
+      "status": "from_document",
+      "note": "DỮ LIỆU MINH HỌA, không có thật."
+    },
+    "filming_notes": {
+      "value": null,
+      "source_ids": [],
+      "status": "no_data"
+    }
+  },
+  "media_sources": {
+    "photos": [],
+    "updated_at": "2026-12-17",
+    "sources": [
+      {
+        "id": "d1",
+        "title": "Dữ liệu minh họa do đội tự đặt ra để thử thuật toán",
+        "publisher": "HUE NEXUS",
+        "type": "illustrative",
+        "reliability": "low",
+        "accessed_at": "2026-12-17"
+      }
+    ]
+  }
+}
